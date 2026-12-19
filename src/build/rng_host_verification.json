@@ -1,0 +1,36 @@
+{
+  "reference": "unmodified NVIDIA cuRAND host inline implementation",
+  "device_normal_bit_matching": "UNVERIFIED",
+  "generators": {
+    "xorwow": {
+      "state_size": 48,
+      "initial_states_bit_matching": 790,
+      "integer_draws_bit_matching": 25280,
+      "uniform_draws_bit_matching": 25280,
+      "host_normal_draws_checked": 12640,
+      "host_normal_draws_bit_matching": 12640,
+      "host_normal_max_abs_error": 0,
+      "host_normal_max_rel_error": 0,
+      "host_normal_max_ulp_error": 0,
+      "host_normal_atol": 1e-06,
+      "host_normal_rtol": 1e-05,
+      "final_integer_states_bit_matching": 790,
+      "final_float_caches_bit_matching": 790
+    },
+    "philox": {
+      "state_size": 64,
+      "initial_states_bit_matching": 790,
+      "integer_draws_bit_matching": 25280,
+      "uniform_draws_bit_matching": 25280,
+      "host_normal_draws_checked": 12640,
+      "host_normal_draws_bit_matching": 12640,
+      "host_normal_max_abs_error": 0,
+      "host_normal_max_rel_error": 0,
+      "host_normal_max_ulp_error": 0,
+      "host_normal_atol": 1e-06,
+      "host_normal_rtol": 1e-05,
+      "final_integer_states_bit_matching": 790,
+      "final_float_caches_bit_matching": 790
+    }
+  }
+}

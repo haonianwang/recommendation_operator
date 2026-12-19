@@ -1,0 +1,484 @@
+{
+  "target": "Ascend950PR / DAV_3510",
+  "cann": "9.3.0",
+  "external_sdk_interfaces_verified": false,
+  "operators": [
+    {
+      "api": "byted_optimizer::tensorflow::ApplyAdaMomKernel<T>",
+      "golden_document": "optimizer/tensorflow/adamom_op/ApplyAdaMomKernel.md",
+      "implementation_directory": "optimizer/tensorflow/adamom_op",
+      "module": "dense",
+      "interface": "source_signature_match",
+      "build": "compiled_standalone",
+      "precision": "passed_npu_numpy_reference"
+    },
+    {
+      "api": "byted_optimizer::tensorflow::ApplyAdaNestKernel<T>",
+      "golden_document": "optimizer/tensorflow/adanest_op/ApplyAdaNestKernel.md",
+      "implementation_directory": "optimizer/tensorflow/adanest_op",
+      "module": "dense",
+      "interface": "source_signature_match",
+      "build": "compiled_standalone",
+      "precision": "passed_npu_numpy_reference"
+    },
+    {
+      "api": "byted_optimizer::tensorflow::ApplyAssignKernel<T>",
+      "golden_document": "optimizer/tensorflow/assign_op/ApplyAssignKernel.md",
+      "implementation_directory": "optimizer/tensorflow/assign_op",
+      "module": "dense",
+      "interface": "source_signature_match",
+      "build": "compiled_standalone",
+      "precision": "passed_npu_numpy_reference"
+    },
+    {
+      "api": "byted_optimizer::tensorflow::DenseUpdate<NPUDevice, T, ADD>::operator()",
+      "golden_document": "optimizer/tensorflow/dense_update_functor/ADD.md",
+      "implementation_directory": "optimizer/tensorflow/dense_update_functor",
+      "module": "dense",
+      "interface": "source_signature_match",
+      "build": "compiled_standalone",
+      "precision": "passed_npu_numpy_reference"
+    },
+    {
+      "api": "byted_optimizer::tensorflow::DenseUpdate<NPUDevice, T, ASSIGN>::operator()",
+      "golden_document": "optimizer/tensorflow/dense_update_functor/ASSIGN.md",
+      "implementation_directory": "optimizer/tensorflow/dense_update_functor",
+      "module": "dense",
+      "interface": "source_signature_match",
+      "build": "compiled_standalone",
+      "precision": "passed_npu_numpy_reference"
+    },
+    {
+      "api": "byted_optimizer::tensorflow::DenseUpdate<NPUDevice, T, SUB>::operator()",
+      "golden_document": "optimizer/tensorflow/dense_update_functor/SUB.md",
+      "implementation_directory": "optimizer/tensorflow/dense_update_functor",
+      "module": "dense",
+      "interface": "source_signature_match",
+      "build": "compiled_standalone",
+      "precision": "passed_npu_numpy_reference"
+    },
+    {
+      "api": "byted_optimizer::tensorflow::ApplyFTMLKernel<T>",
+      "golden_document": "optimizer/tensorflow/ftml_op/ApplyFTMLKernel.md",
+      "implementation_directory": "optimizer/tensorflow/ftml_op",
+      "module": "dense",
+      "interface": "source_signature_match",
+      "build": "compiled_standalone",
+      "precision": "passed_npu_numpy_reference"
+    },
+    {
+      "api": "byted_optimizer::tensorflow::ApplyFTRLKernel<T>",
+      "golden_document": "optimizer/tensorflow/ftrl_op/ApplyFTRLKernel.md",
+      "implementation_directory": "optimizer/tensorflow/ftrl_op",
+      "module": "dense",
+      "interface": "source_signature_match",
+      "build": "compiled_standalone",
+      "precision": "passed_npu_numpy_reference"
+    },
+    {
+      "api": "byted_optimizer::tensorflow::ApplyRMSPropV2LambKernel1<T>",
+      "golden_document": "optimizer/tensorflow/rmsprop_v2_lamb_op/ApplyRMSPropV2LambKernel1.md",
+      "implementation_directory": "optimizer/tensorflow/rmsprop_v2_lamb_op",
+      "module": "dense",
+      "interface": "source_signature_match",
+      "build": "compiled_standalone",
+      "precision": "passed_npu_numpy_reference"
+    },
+    {
+      "api": "byted_optimizer::tensorflow::ApplyRMSPropV2LambKernel2<T>",
+      "golden_document": "optimizer/tensorflow/rmsprop_v2_lamb_op/ApplyRMSPropV2LambKernel2.md",
+      "implementation_directory": "optimizer/tensorflow/rmsprop_v2_lamb_op",
+      "module": "dense",
+      "interface": "source_signature_match",
+      "build": "compiled_standalone",
+      "precision": "passed_npu_numpy_reference"
+    },
+    {
+      "api": "byted_optimizer::tensorflow::ApplyRMSPropV2LambKernel3<T>",
+      "golden_document": "optimizer/tensorflow/rmsprop_v2_lamb_op/ApplyRMSPropV2LambKernel3.md",
+      "implementation_directory": "optimizer/tensorflow/rmsprop_v2_lamb_op",
+      "module": "dense",
+      "interface": "source_signature_match",
+      "build": "compiled_standalone",
+      "precision": "passed_npu_numpy_reference"
+    },
+    {
+      "api": "byted_optimizer::tensorflow::ApplyRMSPropV2Kernel<T>",
+      "golden_document": "optimizer/tensorflow/rmsprop_v2_op/ApplyRMSPropV2Kernel.md",
+      "implementation_directory": "optimizer/tensorflow/rmsprop_v2_op",
+      "module": "dense",
+      "interface": "source_signature_match",
+      "build": "compiled_standalone",
+      "precision": "passed_npu_numpy_reference"
+    },
+    {
+      "api": "embedding::k_init_embedding<StoreT, ComputeT, OptimizerT>",
+      "golden_document": "trainer/embedding/core/storage/gpu/chunk_store_gpu/k_init_embedding.md",
+      "implementation_directory": "trainer/embedding/core/storage/npu/chunk_store_npu",
+      "module": "embedding",
+      "interface": "source_signature_match",
+      "build": "compiled_standalone",
+      "precision": "passed_npu_numpy_reference"
+    },
+    {
+      "api": "embedding::k_read_embedding<StoreT, ComputeT, OptimizerT>",
+      "golden_document": "trainer/embedding/core/storage/gpu/chunk_store_gpu/k_read_embedding.md",
+      "implementation_directory": "trainer/embedding/core/storage/npu/chunk_store_npu",
+      "module": "embedding",
+      "interface": "source_signature_match",
+      "build": "compiled_standalone",
+      "precision": "passed_npu_numpy_reference"
+    },
+    {
+      "api": "embedding::k_update_embedding<StoreT, ComputeT, OptimizerT>",
+      "golden_document": "trainer/embedding/core/storage/gpu/chunk_store_gpu/k_update_embedding.md",
+      "implementation_directory": "trainer/embedding/core/storage/npu/chunk_store_npu",
+      "module": "embedding",
+      "interface": "source_signature_match",
+      "build": "compiled_standalone",
+      "precision": "passed_npu_numpy_reference"
+    },
+    {
+      "api": "embedding::k_compress_init_value_tf32",
+      "golden_document": "trainer/embedding/core/storage/gpu/embedding_amp_gpu/k_compress_init_value_tf32.md",
+      "implementation_directory": "trainer/embedding/core/storage/npu/embedding_amp_npu",
+      "module": "embedding",
+      "interface": "source_signature_match",
+      "build": "compiled_standalone",
+      "precision": "passed_npu_numpy_reference"
+    },
+    {
+      "api": "embedding::k_gather",
+      "golden_document": "trainer/embedding/core/storage/gpu/embedding_amp_gpu/k_gather.md",
+      "implementation_directory": "trainer/embedding/core/storage/npu/embedding_amp_npu",
+      "module": "embedding",
+      "interface": "source_signature_match",
+      "build": "compiled_standalone",
+      "precision": "passed_npu_numpy_reference"
+    },
+    {
+      "api": "embedding::k_gather_tf32",
+      "golden_document": "trainer/embedding/core/storage/gpu/embedding_amp_gpu/k_gather_tf32.md",
+      "implementation_directory": "trainer/embedding/core/storage/npu/embedding_amp_npu",
+      "module": "embedding",
+      "interface": "source_signature_match",
+      "build": "compiled_standalone",
+      "precision": "passed_npu_numpy_reference"
+    },
+    {
+      "api": "embedding::k_scatter_update",
+      "golden_document": "trainer/embedding/core/storage/gpu/embedding_amp_gpu/k_scatter_update.md",
+      "implementation_directory": "trainer/embedding/core/storage/npu/embedding_amp_npu",
+      "module": "embedding",
+      "interface": "source_signature_match",
+      "build": "compiled_standalone",
+      "precision": "passed_npu_numpy_reference"
+    },
+    {
+      "api": "embedding::k_scatter_update_tf32",
+      "golden_document": "trainer/embedding/core/storage/gpu/embedding_amp_gpu/k_scatter_update_tf32.md",
+      "implementation_directory": "trainer/embedding/core/storage/npu/embedding_amp_npu",
+      "module": "embedding",
+      "interface": "source_signature_match",
+      "build": "compiled_standalone",
+      "precision": "passed_npu_numpy_reference"
+    },
+    {
+      "api": "embedding::k_curand_init",
+      "golden_document": "trainer/embedding/core/storage/gpu/embedding_kernel_utils/k_curand_init.md",
+      "implementation_directory": "trainer/embedding/core/storage/npu/embedding_kernel_utils",
+      "module": "embedding",
+      "interface": "source_signature_match",
+      "build": "compiled_standalone",
+      "precision": "passed_npu_numpy_reference"
+    },
+    {
+      "api": "element_wise_mul",
+      "golden_document": "trainer/ops/comm/global_norm/clip_by_global_norm/element_wise_mul.md",
+      "implementation_directory": "trainer/ops/comm/global_norm/clip_by_global_norm",
+      "module": "comm",
+      "interface": "source_signature_match",
+      "build": "compiled_standalone",
+      "precision": "passed_npu_numpy_reference"
+    },
+    {
+      "api": "lagrange::generate_assign_edges_kernel",
+      "golden_document": "trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_backward/generate_assign_edges_kernel.md",
+      "implementation_directory": "trainer/ops/comm/npu_pooling_kernel/npu_pooling_backward",
+      "module": "comm",
+      "interface": "source_signature_match",
+      "build": "compiled_standalone",
+      "precision": "passed_npu_numpy_reference"
+    },
+    {
+      "api": "lagrange::npu_pooling_backward_kernel<DATA_TYPE, BLOCK_READ_EMB, TILE_INDICES>",
+      "golden_document": "trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_backward/gpu_pooling_backward_kernel.md",
+      "implementation_directory": "trainer/ops/comm/npu_pooling_kernel/npu_pooling_backward",
+      "module": "comm",
+      "interface": "source_signature_match",
+      "build": "compiled_standalone",
+      "precision": "passed_npu_numpy_reference"
+    },
+    {
+      "api": "lagrange::npu_pooling_forward_kernel<DATA_TYPE, BLOCK_READ_EMB, TILE_INDICES>",
+      "golden_document": "trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_forward/gpu_pooling_forward_kernel.md",
+      "implementation_directory": "trainer/ops/comm/npu_pooling_kernel/npu_pooling_forward",
+      "module": "comm",
+      "interface": "source_signature_match",
+      "build": "compiled_standalone",
+      "precision": "passed_npu_numpy_reference"
+    },
+    {
+      "api": "lagrange::init_kernel<T>",
+      "golden_document": "trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_forward/init_kernel.md",
+      "implementation_directory": "trainer/ops/comm/npu_pooling_kernel/npu_pooling_forward",
+      "module": "comm",
+      "interface": "source_signature_match",
+      "build": "compiled_standalone",
+      "precision": "passed_npu_numpy_reference"
+    },
+    {
+      "api": "lagrange::npu_transpose<DATA_TYPE>",
+      "golden_document": "trainer/ops/comm/gpu_transpose/gpu_transpose/gpu_transpose.md",
+      "implementation_directory": "trainer/ops/comm/npu_transpose/npu_transpose",
+      "module": "comm",
+      "interface": "source_signature_match",
+      "build": "compiled_standalone",
+      "precision": "passed_npu_numpy_reference"
+    },
+    {
+      "api": "lagrange::npu_transpose_v2<DATA_TYPE>",
+      "golden_document": "trainer/ops/comm/gpu_transpose/gpu_transpose/gpu_transpose_v2.md",
+      "implementation_directory": "trainer/ops/comm/npu_transpose/npu_transpose",
+      "module": "comm",
+      "interface": "source_signature_match",
+      "build": "compiled_standalone",
+      "precision": "passed_npu_numpy_reference"
+    },
+    {
+      "api": "lagrange::dandelion::UnsortedSegmentRegCachedKernel<T, Index, OuterDimTileSize>",
+      "golden_document": "trainer/ops/comm/math/segment_sum/UnsortedSegmentRegCachedKernel.md",
+      "implementation_directory": "trainer/ops/comm/math/segment_sum",
+      "module": "comm",
+      "interface": "source_signature_match",
+      "build": "compiled_standalone",
+      "precision": "passed_npu_numpy_reference"
+    },
+    {
+      "api": "lagrange::unpack_allgather_add_with_segments_kernel",
+      "golden_document": "trainer/ops/comm/nccl/unpack_allgather_kernel/unpack_allgather_add_with_segments_kernel.md",
+      "implementation_directory": "trainer/ops/comm/nccl/unpack_allgather_kernel",
+      "module": "comm",
+      "interface": "source_signature_match",
+      "build": "compiled_standalone",
+      "precision": "passed_npu_numpy_reference"
+    },
+    {
+      "api": "lagrange::unpack_allgather_kernel",
+      "golden_document": "trainer/ops/comm/nccl/unpack_allgather_kernel/unpack_allgather_kernel.md",
+      "implementation_directory": "trainer/ops/comm/nccl/unpack_allgather_kernel",
+      "module": "comm",
+      "interface": "source_signature_match",
+      "build": "compiled_standalone",
+      "precision": "passed_npu_numpy_reference"
+    },
+    {
+      "api": "lagrange::unpack_allgather_with_segments_kernel",
+      "golden_document": "trainer/ops/comm/nccl/unpack_allgather_kernel/unpack_allgather_with_segments_kernel.md",
+      "implementation_directory": "trainer/ops/comm/nccl/unpack_allgather_kernel",
+      "module": "comm",
+      "interface": "source_signature_match",
+      "build": "compiled_standalone",
+      "precision": "passed_npu_numpy_reference"
+    },
+    {
+      "api": "lagrange::size_tensor_kernel",
+      "golden_document": "trainer/ops/comm/size_tensor/size_tensor/size_tensor_kernel.md",
+      "implementation_directory": "trainer/ops/comm/size_tensor/size_tensor",
+      "module": "comm",
+      "interface": "source_signature_match",
+      "build": "compiled_standalone",
+      "precision": "passed_npu_numpy_reference"
+    },
+    {
+      "api": "optimizer::AdaCountCUDAImpl::opt_ctx_functor<StoreT, ComputeT>",
+      "golden_document": "trainer/optimizer/cuda/impl/adacount/opt_ctx_functor.md",
+      "implementation_directory": "trainer/optimizer/cuda/impl/adacount",
+      "module": "sparse",
+      "interface": "source_signature_match",
+      "build": "compiled_standalone",
+      "precision": "passed_npu_numpy_reference"
+    },
+    {
+      "api": "optimizer::AdaCountGroupLassoCUDAImpl::opt_ctx_functor<StoreT, ComputeT>",
+      "golden_document": "trainer/optimizer/cuda/impl/adacount_group_lasso/opt_ctx_functor.md",
+      "implementation_directory": "trainer/optimizer/cuda/impl/adacount_group_lasso",
+      "module": "sparse",
+      "interface": "source_signature_match",
+      "build": "compiled_standalone",
+      "precision": "passed_npu_numpy_reference"
+    },
+    {
+      "api": "optimizer::AdaGradCUDAImpl::opt_ctx_functor<StoreT, ComputeT>",
+      "golden_document": "trainer/optimizer/cuda/impl/adagrad/opt_ctx_functor.md",
+      "implementation_directory": "trainer/optimizer/cuda/impl/adagrad",
+      "module": "sparse",
+      "interface": "source_signature_match",
+      "build": "compiled_standalone",
+      "precision": "passed_npu_numpy_reference"
+    },
+    {
+      "api": "optimizer::AdamWCUDAImpl::opt_ctx_functor<StoreT, ComputeT>",
+      "golden_document": "trainer/optimizer/cuda/impl/adamw/opt_ctx_functor.md",
+      "implementation_directory": "trainer/optimizer/cuda/impl/adamw",
+      "module": "sparse",
+      "interface": "source_signature_match",
+      "build": "compiled_standalone",
+      "precision": "passed_npu_numpy_reference"
+    },
+    {
+      "api": "optimizer::AdaNormCUDAImpl::opt_ctx_functor<StoreT, ComputeT>",
+      "golden_document": "trainer/optimizer/cuda/impl/adanorm/opt_ctx_functor.md",
+      "implementation_directory": "trainer/optimizer/cuda/impl/adanorm",
+      "module": "sparse",
+      "interface": "source_signature_match",
+      "build": "compiled_standalone",
+      "precision": "passed_npu_numpy_reference"
+    },
+    {
+      "api": "optimizer::AssignCUDAImpl::opt_ctx_functor<StoreT, ComputeT>",
+      "golden_document": "trainer/optimizer/cuda/impl/assign/opt_ctx_functor.md",
+      "implementation_directory": "trainer/optimizer/cuda/impl/assign",
+      "module": "sparse",
+      "interface": "source_signature_match",
+      "build": "compiled_standalone",
+      "precision": "passed_npu_numpy_reference"
+    },
+    {
+      "api": "optimizer::FtrlCUDAImpl::opt_ctx_functor<StoreT, ComputeT>",
+      "golden_document": "trainer/optimizer/cuda/impl/ftrl/opt_ctx_functor.md",
+      "implementation_directory": "trainer/optimizer/cuda/impl/ftrl",
+      "module": "sparse",
+      "interface": "source_signature_match",
+      "build": "compiled_standalone",
+      "precision": "passed_npu_numpy_reference"
+    },
+    {
+      "api": "optimizer::FtrlGroupLassoCUDAImpl::opt_ctx_functor<StoreT, ComputeT>",
+      "golden_document": "trainer/optimizer/cuda/impl/ftrl_group_lasso/opt_ctx_functor.md",
+      "implementation_directory": "trainer/optimizer/cuda/impl/ftrl_group_lasso",
+      "module": "sparse",
+      "interface": "source_signature_match",
+      "build": "compiled_standalone",
+      "precision": "passed_npu_numpy_reference"
+    },
+    {
+      "api": "optimizer::FTRLVecCUDAImpl::opt_ctx_functor<StoreT, ComputeT>",
+      "golden_document": "trainer/optimizer/cuda/impl/ftrl_vec/opt_ctx_functor.md",
+      "implementation_directory": "trainer/optimizer/cuda/impl/ftrl_vec",
+      "module": "sparse",
+      "interface": "source_signature_match",
+      "build": "compiled_standalone",
+      "precision": "passed_npu_numpy_reference"
+    },
+    {
+      "api": "optimizer::MovingAverageCUDAImpl::opt_ctx_functor<StoreT, ComputeT>",
+      "golden_document": "trainer/optimizer/cuda/impl/moving_average/opt_ctx_functor.md",
+      "implementation_directory": "trainer/optimizer/cuda/impl/moving_average",
+      "module": "sparse",
+      "interface": "source_signature_match",
+      "build": "compiled_standalone",
+      "precision": "passed_npu_numpy_reference"
+    },
+    {
+      "api": "optimizer::RMSPropV2CUDAImpl::opt_ctx_functor<StoreT, ComputeT>",
+      "golden_document": "trainer/optimizer/cuda/impl/rmsprop_v2/opt_ctx_functor.md",
+      "implementation_directory": "trainer/optimizer/cuda/impl/rmsprop_v2",
+      "module": "sparse",
+      "interface": "source_signature_match",
+      "build": "compiled_standalone",
+      "precision": "passed_npu_numpy_reference"
+    },
+    {
+      "api": "optimizer::SGDCUDAImpl::opt_ctx_functor<StoreT, ComputeT>",
+      "golden_document": "trainer/optimizer/cuda/impl/sgd/opt_ctx_functor.md",
+      "implementation_directory": "trainer/optimizer/cuda/impl/sgd",
+      "module": "sparse",
+      "interface": "source_signature_match",
+      "build": "compiled_standalone",
+      "precision": "passed_npu_numpy_reference"
+    }
+  ],
+  "interface_evidence": [
+    "build/interface_verification.json",
+    "Original sparse 36 device-method signatures and DenseUpdate/SDK class prototypes reviewed separately."
+  ],
+  "npu_evidence": {
+    "comm": "build/comm_verification.json",
+    "dense": "build/dense_verification.json",
+    "sparse": "build/sparse_verification.json",
+    "embedding": "build/embedding_verification.json",
+    "rng": "build/rng_device_verification.json",
+    "sparse_maxdim": "build/sparse_maxdim_verification.json"
+  },
+  "remaining_verification": [
+    "Real Erdos/TensorFlow SDK ABI and integration require external dependencies",
+    "CUDA GPU cross-device oracle and whole-model training not executed"
+  ],
+  "build_libraries": {
+    "comm": {
+      "path": "build/libhelios_comm.so",
+      "sha256": "69331168bcdef7f4d119488ff037be526e8a0d94736d2931240f0b98fad5881d"
+    },
+    "dense": {
+      "path": "build/libhelios_dense.so",
+      "sha256": "9a654e45dd825546ad412d956b585d392ff8903993cb43334f3ace2b2890b24b"
+    },
+    "sparse": {
+      "path": "build/libhelios_sparse.so",
+      "sha256": "908cc2903c9f91f2bff8748b9e561ad39c9f87f74c0293c6bc4512c620fc9477"
+    },
+    "embedding": {
+      "path": "build/libhelios_embedding.so",
+      "sha256": "f72ef078d090041cade48bf988f473f0e1c317b058e7f51d36c13bf087e93ee8"
+    }
+  },
+  "validation_summary": {
+    "comm": {
+      "apis": 12,
+      "passed": 57,
+      "failed": 0
+    },
+    "dense": {
+      "apis": 12,
+      "passed": 181,
+      "failed": 0
+    },
+    "sparse": {
+      "apis": 12,
+      "passed": 209,
+      "failed": 0,
+      "named_methods": 36
+    },
+    "embedding": {
+      "apis": 9,
+      "passed_checks": 74,
+      "failed": 0
+    },
+    "sparse_max_dim": {
+      "dim": 1024,
+      "passed": 12,
+      "failed": 0
+    },
+    "rng": {
+      "generators": 2,
+      "cases_per_generator": 8,
+      "normal_values": 128,
+      "max_abs_error": 2.384185791015625e-07,
+      "integers_uniform_integer_state": "bitwise_equal"
+    },
+    "original_kernel_signatures": 30,
+    "original_sparse_method_signatures": 36
+  },
+  "implementation_status": "implemented_and_standalone_verified"
+}

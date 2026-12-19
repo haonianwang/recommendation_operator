@@ -1,0 +1,182 @@
+In file included from /data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/comm_launch.asc:2:
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_forward/gpu_pooling_forward.cuh:16:3: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+  for (int64_t i = 0; i < iter_b; i++) {
+  ^
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_forward/gpu_pooling_forward.cuh:16:3: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_forward/gpu_pooling_forward.cuh:81:3: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+  for (int b = 0; b < iter_indices_block; b++) {
+  ^
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_forward/gpu_pooling_forward.cuh:91:5: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+    for (int i = 0; i < iter_indices_thread; i++) {
+    ^
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_forward/gpu_pooling_forward.cuh:99:7: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+      for (int64_t j = 0; j < iter_emb; j++) {
+      ^
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_forward/gpu_pooling_forward.cuh:81:3: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+  for (int b = 0; b < iter_indices_block; b++) {
+  ^
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_forward/gpu_pooling_forward.cuh:91:5: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+    for (int i = 0; i < iter_indices_thread; i++) {
+    ^
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_forward/gpu_pooling_forward.cuh:99:7: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+      for (int64_t j = 0; j < iter_emb; j++) {
+      ^
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_forward/gpu_pooling_forward.cuh:81:3: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+  for (int b = 0; b < iter_indices_block; b++) {
+  ^
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_forward/gpu_pooling_forward.cuh:99:7: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+      for (int64_t j = 0; j < iter_emb; j++) {
+      ^
+In file included from /data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/comm_launch.asc:3:
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_backward/gpu_pooling_backward.cuh:47:3: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+  for (int b = 0; b < iter_indices_block; b++) {
+  ^
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_backward/gpu_pooling_backward.cuh:59:5: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+    for (int i = 0; i < iter_indices_thread; i++) {
+    ^
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_backward/gpu_pooling_backward.cuh:68:7: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+      for (int64_t j = 0; j < iter_emb; j++) {
+      ^
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_backward/gpu_pooling_backward.cuh:47:3: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+  for (int b = 0; b < iter_indices_block; b++) {
+  ^
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_backward/gpu_pooling_backward.cuh:59:5: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+    for (int i = 0; i < iter_indices_thread; i++) {
+    ^
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_backward/gpu_pooling_backward.cuh:68:7: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+      for (int64_t j = 0; j < iter_emb; j++) {
+      ^
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_backward/gpu_pooling_backward.cuh:47:3: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+  for (int b = 0; b < iter_indices_block; b++) {
+  ^
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_backward/gpu_pooling_backward.cuh:68:7: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+      for (int64_t j = 0; j < iter_emb; j++) {
+      ^
+In file included from /data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/comm_launch.asc:2:
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_forward/gpu_pooling_forward.cuh:16:3: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+  for (int64_t i = 0; i < iter_b; i++) {
+  ^
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_forward/gpu_pooling_forward.cuh:81:3: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+  for (int b = 0; b < iter_indices_block; b++) {
+  ^
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_forward/gpu_pooling_forward.cuh:91:5: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+    for (int i = 0; i < iter_indices_thread; i++) {
+    ^
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_forward/gpu_pooling_forward.cuh:99:7: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+      for (int64_t j = 0; j < iter_emb; j++) {
+      ^
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_forward/gpu_pooling_forward.cuh:81:3: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+  for (int b = 0; b < iter_indices_block; b++) {
+  ^
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_forward/gpu_pooling_forward.cuh:91:5: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+    for (int i = 0; i < iter_indices_thread; i++) {
+    ^
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_forward/gpu_pooling_forward.cuh:99:7: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+      for (int64_t j = 0; j < iter_emb; j++) {
+      ^
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_forward/gpu_pooling_forward.cuh:81:3: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+  for (int b = 0; b < iter_indices_block; b++) {
+  ^
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_forward/gpu_pooling_forward.cuh:99:7: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+      for (int64_t j = 0; j < iter_emb; j++) {
+      ^
+In file included from /data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/comm_launch.asc:3:
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_backward/gpu_pooling_backward.cuh:47:3: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+  for (int b = 0; b < iter_indices_block; b++) {
+  ^
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_backward/gpu_pooling_backward.cuh:59:5: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+    for (int i = 0; i < iter_indices_thread; i++) {
+    ^
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_backward/gpu_pooling_backward.cuh:68:7: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+      for (int64_t j = 0; j < iter_emb; j++) {
+      ^
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_backward/gpu_pooling_backward.cuh:47:3: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+  for (int b = 0; b < iter_indices_block; b++) {
+  ^
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_backward/gpu_pooling_backward.cuh:59:5: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+    for (int i = 0; i < iter_indices_thread; i++) {
+    ^
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_backward/gpu_pooling_backward.cuh:68:7: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+      for (int64_t j = 0; j < iter_emb; j++) {
+      ^
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_backward/gpu_pooling_backward.cuh:47:3: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+  for (int b = 0; b < iter_indices_block; b++) {
+  ^
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_backward/gpu_pooling_backward.cuh:68:7: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+      for (int64_t j = 0; j < iter_emb; j++) {
+      ^
+In file included from /data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/comm_launch.asc:2:
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_forward/gpu_pooling_forward.cuh:81:3: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+  for (int b = 0; b < iter_indices_block; b++) {
+  ^
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_forward/gpu_pooling_forward.cuh:91:5: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+    for (int i = 0; i < iter_indices_thread; i++) {
+    ^
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_forward/gpu_pooling_forward.cuh:99:7: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+      for (int64_t j = 0; j < iter_emb; j++) {
+      ^
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_forward/gpu_pooling_forward.cuh:81:3: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+  for (int b = 0; b < iter_indices_block; b++) {
+  ^
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_forward/gpu_pooling_forward.cuh:91:5: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+    for (int i = 0; i < iter_indices_thread; i++) {
+    ^
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_forward/gpu_pooling_forward.cuh:99:7: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+      for (int64_t j = 0; j < iter_emb; j++) {
+      ^
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_forward/gpu_pooling_forward.cuh:81:3: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+  for (int b = 0; b < iter_indices_block; b++) {
+  ^
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_forward/gpu_pooling_forward.cuh:99:7: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+      for (int64_t j = 0; j < iter_emb; j++) {
+      ^
+In file included from /data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/comm_launch.asc:3:
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_backward/gpu_pooling_backward.cuh:47:3: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+  for (int b = 0; b < iter_indices_block; b++) {
+  ^
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_backward/gpu_pooling_backward.cuh:59:5: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+    for (int i = 0; i < iter_indices_thread; i++) {
+    ^
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_backward/gpu_pooling_backward.cuh:68:7: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+      for (int64_t j = 0; j < iter_emb; j++) {
+      ^
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_backward/gpu_pooling_backward.cuh:47:3: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+  for (int b = 0; b < iter_indices_block; b++) {
+  ^
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_backward/gpu_pooling_backward.cuh:59:5: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+    for (int i = 0; i < iter_indices_thread; i++) {
+    ^
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_backward/gpu_pooling_backward.cuh:68:7: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+      for (int64_t j = 0; j < iter_emb; j++) {
+      ^
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_backward/gpu_pooling_backward.cuh:47:3: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+  for (int b = 0; b < iter_indices_block; b++) {
+  ^
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_backward/gpu_pooling_backward.cuh:68:7: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+      for (int64_t j = 0; j < iter_emb; j++) {
+      ^
+In file included from /data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/comm_launch.asc:2:
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_forward/gpu_pooling_forward.cuh:16:3: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+  for (int64_t i = 0; i < iter_b; i++) {
+  ^
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_forward/gpu_pooling_forward.cuh:16:3: warning: loop not unrolled: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+53 warnings generated when compiling for dav-c310-vec.
+In file included from /data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/embedding/module.asc:6:
+In file included from /data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/embedding/core/storage/gpu/embedding_amp_gpu/embedding_amp_gpu.asc:2:
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/embedding/core/storage/gpu/embedding_amp_gpu/embedding_amp_gpu.cuh:16:1: warning: ignored 'inline' attribute on kernel function 'k_gather' [-Wcuda-compat]
+inline __global__ void k_gather(ChunkStoreGPUMeta chunk_meta, size_t hvi_num,
+^
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/embedding/core/storage/gpu/embedding_amp_gpu/embedding_amp_gpu.cuh:33:1: warning: ignored 'inline' attribute on kernel function 'k_scatter_update' [-Wcuda-compat]
+inline __global__ void k_scatter_update(ChunkStoreGPUMeta chunk_meta,
+^
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/embedding/core/storage/gpu/embedding_amp_gpu/embedding_amp_gpu.cuh:113:1: warning: ignored 'inline' attribute on kernel function 'k_scatter_update_tf32' [-Wcuda-compat]
+inline __global__ void k_scatter_update_tf32(ChunkStoreGPUMeta chunk_meta,
+^
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/embedding/core/storage/gpu/embedding_amp_gpu/embedding_amp_gpu.cuh:239:1: warning: ignored 'inline' attribute on kernel function 'k_gather_tf32' [-Wcuda-compat]
+inline __global__ void k_gather_tf32(ChunkStoreGPUMeta chunk_meta,
+^
+/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/trainer/embedding/core/storage/gpu/embedding_amp_gpu/embedding_amp_gpu.cuh:260:1: warning: ignored 'inline' attribute on kernel function 'k_compress_init_value_tf32' [-Wcuda-compat]
+inline __global__ void k_compress_init_value_tf32(float* embedding,
+^
+5 warnings generated when compiling for host.
+Built Helios Ascend C libraries in /data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/build

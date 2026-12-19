@@ -1,0 +1,42 @@
+{
+  "scope": "Source declarations and implementation availability; external framework ABI not verified",
+  "kernel_argument_lists": {
+    "status": "MATCH",
+    "count": 30,
+    "evidence": "interface_verification.json"
+  },
+  "sparse_functors": {
+    "status": "MATCH",
+    "classes": 12,
+    "methods": 36,
+    "checks": [
+      "class names",
+      "inheritance",
+      "template parameters",
+      "return types",
+      "argument lists",
+      "method bodies present"
+    ]
+  },
+  "dense_update": {
+    "status": "MATCH",
+    "apis": [
+      "ADD",
+      "SUB",
+      "ASSIGN"
+    ],
+    "instantiations": [
+      "float",
+      "double"
+    ]
+  },
+  "sdk_cuda_optimizer": {
+    "status": "MATCH",
+    "template_parameters": 5,
+    "device_methods": 15,
+    "host_methods": 2,
+    "full_sdk_compiled": false
+  },
+  "adacount_header_visibility": "Original class available via canonical erdos bridge or HELIOS_EXPOSE_OPTIMIZER_FUNCTORS/pureSIMT; old host C interface preserved",
+  "review": "Independent read-only QA against golden"
+}

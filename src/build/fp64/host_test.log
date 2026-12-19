@@ -1,0 +1,4 @@
+IEEE754 binary64 checks=5277939 failures=0
+Corpus: 48 signed edge values, 250000 deterministic random pairs, native FP64 oracle.
+Checks: +/-/*//sqrt, comparisons, finite/NaN/abs/max, compounds, FP32/FP64 and int64 conversions, bitcopy ABI.
+NaNs: quiet NaN classification checked; payload choice follows SoftFloat 8086-SSE policy.

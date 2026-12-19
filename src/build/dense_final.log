@@ -1,0 +1,182 @@
+PASS helios_ApplyAdaMomKernel_f32/regular/n257/g7/b64
+PASS helios_ApplyAdaMomKernel_f32/single_element/n1/g7/b64
+PASS helios_ApplyAdaMomKernel_f32/empty/n0/g7/b64
+PASS helios_ApplyAdaMomKernel_f32/zero_gradient/n37/g7/b64
+PASS helios_ApplyAdaMomKernel_f32/nonfinite/n37/g7/b64
+PASS helios_ApplyAdaMomKernel_f32/invalid_state/n37/g7/b64
+PASS helios_ApplyAdaMomKernel_f64/regular/n257/g7/b64
+PASS helios_ApplyAdaMomKernel_f64/single_element/n1/g7/b64
+PASS helios_ApplyAdaMomKernel_f64/empty/n0/g7/b64
+PASS helios_ApplyAdaMomKernel_f64/zero_gradient/n37/g7/b64
+PASS helios_ApplyAdaMomKernel_f64/nonfinite/n37/g7/b64
+PASS helios_ApplyAdaMomKernel_f64/invalid_state/n37/g7/b64
+PASS helios_ApplyAdaMomKernel_f64/precision_bits/n37/g7/b64
+PASS helios_ApplyAdaNestKernel_f32/regular/n257/g7/b64
+PASS helios_ApplyAdaNestKernel_f32/single_element/n1/g7/b64
+PASS helios_ApplyAdaNestKernel_f32/empty/n0/g7/b64
+PASS helios_ApplyAdaNestKernel_f32/zero_gradient/n37/g7/b64
+PASS helios_ApplyAdaNestKernel_f32/nonfinite/n37/g7/b64
+PASS helios_ApplyAdaNestKernel_f32/invalid_state/n37/g7/b64
+PASS helios_ApplyAdaNestKernel_f64/regular/n257/g7/b64
+PASS helios_ApplyAdaNestKernel_f64/single_element/n1/g7/b64
+PASS helios_ApplyAdaNestKernel_f64/empty/n0/g7/b64
+PASS helios_ApplyAdaNestKernel_f64/zero_gradient/n37/g7/b64
+PASS helios_ApplyAdaNestKernel_f64/nonfinite/n37/g7/b64
+PASS helios_ApplyAdaNestKernel_f64/invalid_state/n37/g7/b64
+PASS helios_ApplyAdaNestKernel_f64/precision_bits/n37/g7/b64
+PASS helios_ApplyAssignKernel_f32/regular/n257/g7/b64
+PASS helios_ApplyAssignKernel_f32/single_element/n1/g7/b64
+PASS helios_ApplyAssignKernel_f32/empty/n0/g7/b64
+PASS helios_ApplyAssignKernel_f32/zero_gradient/n37/g7/b64
+PASS helios_ApplyAssignKernel_f32/nonfinite/n37/g7/b64
+PASS helios_ApplyAssignKernel_f64/regular/n257/g7/b64
+PASS helios_ApplyAssignKernel_f64/single_element/n1/g7/b64
+PASS helios_ApplyAssignKernel_f64/empty/n0/g7/b64
+PASS helios_ApplyAssignKernel_f64/zero_gradient/n37/g7/b64
+PASS helios_ApplyAssignKernel_f64/nonfinite/n37/g7/b64
+PASS helios_ApplyAssignKernel_f64/precision_bits/n37/g7/b64
+PASS helios_ApplyFTMLKernel_f32/regular/n257/g7/b64
+PASS helios_ApplyFTMLKernel_f32/single_element/n1/g7/b64
+PASS helios_ApplyFTMLKernel_f32/empty/n0/g7/b64
+PASS helios_ApplyFTMLKernel_f32/zero_gradient/n37/g7/b64
+PASS helios_ApplyFTMLKernel_f32/nonfinite/n37/g7/b64
+PASS helios_ApplyFTMLKernel_f32/invalid_state/n37/g7/b64
+PASS helios_ApplyFTMLKernel_f64/regular/n257/g7/b64
+PASS helios_ApplyFTMLKernel_f64/single_element/n1/g7/b64
+PASS helios_ApplyFTMLKernel_f64/empty/n0/g7/b64
+PASS helios_ApplyFTMLKernel_f64/zero_gradient/n37/g7/b64
+PASS helios_ApplyFTMLKernel_f64/nonfinite/n37/g7/b64
+PASS helios_ApplyFTMLKernel_f64/invalid_state/n37/g7/b64
+PASS helios_ApplyFTMLKernel_f64/precision_bits/n37/g7/b64
+PASS helios_ApplyFTRLKernel_f32/regular/n257/g7/b64
+PASS helios_ApplyFTRLKernel_f32/single_element/n1/g7/b64
+PASS helios_ApplyFTRLKernel_f32/empty/n0/g7/b64
+PASS helios_ApplyFTRLKernel_f32/zero_gradient/n37/g7/b64
+PASS helios_ApplyFTRLKernel_f32/nonfinite/n37/g7/b64
+PASS helios_ApplyFTRLKernel_f32/invalid_state/n37/g7/b64
+PASS helios_ApplyFTRLKernel_f64/regular/n257/g7/b64
+PASS helios_ApplyFTRLKernel_f64/single_element/n1/g7/b64
+PASS helios_ApplyFTRLKernel_f64/empty/n0/g7/b64
+PASS helios_ApplyFTRLKernel_f64/zero_gradient/n37/g7/b64
+PASS helios_ApplyFTRLKernel_f64/nonfinite/n37/g7/b64
+PASS helios_ApplyFTRLKernel_f64/invalid_state/n37/g7/b64
+PASS helios_ApplyFTRLKernel_f64/precision_bits/n37/g7/b64
+PASS helios_ApplyRMSPropV2Kernel_f32_compute_f32/regular/n257/g7/b64
+PASS helios_ApplyRMSPropV2Kernel_f32_compute_f32/single_element/n1/g7/b64
+PASS helios_ApplyRMSPropV2Kernel_f32_compute_f32/empty/n0/g7/b64
+PASS helios_ApplyRMSPropV2Kernel_f32_compute_f32/zero_gradient/n37/g7/b64
+PASS helios_ApplyRMSPropV2Kernel_f32_compute_f32/nonfinite/n37/g7/b64
+PASS helios_ApplyRMSPropV2Kernel_f32_compute_f32/invalid_state/n37/g7/b64
+PASS helios_ApplyRMSPropV2Kernel_f32_compute_f64/regular/n257/g7/b64
+PASS helios_ApplyRMSPropV2Kernel_f32_compute_f64/single_element/n1/g7/b64
+PASS helios_ApplyRMSPropV2Kernel_f32_compute_f64/empty/n0/g7/b64
+PASS helios_ApplyRMSPropV2Kernel_f32_compute_f64/zero_gradient/n37/g7/b64
+PASS helios_ApplyRMSPropV2Kernel_f32_compute_f64/nonfinite/n37/g7/b64
+PASS helios_ApplyRMSPropV2Kernel_f32_compute_f64/invalid_state/n37/g7/b64
+PASS helios_ApplyRMSPropV2Kernel_f64_compute_f32/regular/n257/g7/b64
+PASS helios_ApplyRMSPropV2Kernel_f64_compute_f32/single_element/n1/g7/b64
+PASS helios_ApplyRMSPropV2Kernel_f64_compute_f32/empty/n0/g7/b64
+PASS helios_ApplyRMSPropV2Kernel_f64_compute_f32/zero_gradient/n37/g7/b64
+PASS helios_ApplyRMSPropV2Kernel_f64_compute_f32/nonfinite/n37/g7/b64
+PASS helios_ApplyRMSPropV2Kernel_f64_compute_f32/invalid_state/n37/g7/b64
+PASS helios_ApplyRMSPropV2Kernel_f64_compute_f32/precision_bits/n37/g7/b64
+PASS helios_ApplyRMSPropV2Kernel_f64_compute_f64/regular/n257/g7/b64
+PASS helios_ApplyRMSPropV2Kernel_f64_compute_f64/single_element/n1/g7/b64
+PASS helios_ApplyRMSPropV2Kernel_f64_compute_f64/empty/n0/g7/b64
+PASS helios_ApplyRMSPropV2Kernel_f64_compute_f64/zero_gradient/n37/g7/b64
+PASS helios_ApplyRMSPropV2Kernel_f64_compute_f64/nonfinite/n37/g7/b64
+PASS helios_ApplyRMSPropV2Kernel_f64_compute_f64/invalid_state/n37/g7/b64
+PASS helios_ApplyRMSPropV2Kernel_f64_compute_f64/precision_bits/n37/g7/b64
+PASS helios_ApplyRMSPropV2LambKernel1_f32/regular/n257/g32/b64
+PASS helios_ApplyRMSPropV2LambKernel1_f32/single_element/n1/g32/b64
+PASS helios_ApplyRMSPropV2LambKernel1_f32/empty/n0/g32/b64
+PASS helios_ApplyRMSPropV2LambKernel1_f32/zero_gradient/n37/g32/b64
+PASS helios_ApplyRMSPropV2LambKernel1_f32/nonfinite/n37/g32/b64
+PASS helios_ApplyRMSPropV2LambKernel1_f32/invalid_state/n37/g32/b64
+PASS helios_ApplyRMSPropV2LambKernel1_f64/regular/n257/g32/b64
+PASS helios_ApplyRMSPropV2LambKernel1_f64/single_element/n1/g32/b64
+PASS helios_ApplyRMSPropV2LambKernel1_f64/empty/n0/g32/b64
+PASS helios_ApplyRMSPropV2LambKernel1_f64/zero_gradient/n37/g32/b64
+PASS helios_ApplyRMSPropV2LambKernel1_f64/nonfinite/n37/g32/b64
+PASS helios_ApplyRMSPropV2LambKernel1_f64/invalid_state/n37/g32/b64
+PASS helios_ApplyRMSPropV2LambKernel1_f64/precision_bits/n37/g32/b64
+PASS helios_ApplyRMSPropV2LambKernel2_f32/regular/n257/g1/b64
+PASS helios_ApplyRMSPropV2LambKernel2_f32/single_element/n1/g1/b64
+PASS helios_ApplyRMSPropV2LambKernel2_f32/empty/n0/g1/b64
+PASS helios_ApplyRMSPropV2LambKernel2_f32/zero_gradient/n37/g1/b64
+PASS helios_ApplyRMSPropV2LambKernel2_f32/nonfinite/n37/g1/b64
+PASS helios_ApplyRMSPropV2LambKernel2_f32/infinite_norm_capped/n37/g1/b64
+PASS helios_ApplyRMSPropV2LambKernel2_f32/infinite_norm_uncapped/n37/g1/b64
+PASS helios_ApplyRMSPropV2LambKernel2_f32/zero_denominator/n37/g1/b64
+PASS helios_ApplyRMSPropV2LambKernel2_f64/regular/n257/g1/b64
+PASS helios_ApplyRMSPropV2LambKernel2_f64/single_element/n1/g1/b64
+PASS helios_ApplyRMSPropV2LambKernel2_f64/empty/n0/g1/b64
+PASS helios_ApplyRMSPropV2LambKernel2_f64/zero_gradient/n37/g1/b64
+PASS helios_ApplyRMSPropV2LambKernel2_f64/nonfinite/n37/g1/b64
+PASS helios_ApplyRMSPropV2LambKernel2_f64/precision_bits/n37/g1/b64
+PASS helios_ApplyRMSPropV2LambKernel2_f64/infinite_norm_capped/n37/g1/b64
+PASS helios_ApplyRMSPropV2LambKernel2_f64/infinite_norm_uncapped/n37/g1/b64
+PASS helios_ApplyRMSPropV2LambKernel2_f64/zero_denominator/n37/g1/b64
+PASS helios_ApplyRMSPropV2LambKernel3_f32/regular/n257/g7/b64
+PASS helios_ApplyRMSPropV2LambKernel3_f32/single_element/n1/g7/b64
+PASS helios_ApplyRMSPropV2LambKernel3_f32/empty/n0/g7/b64
+PASS helios_ApplyRMSPropV2LambKernel3_f32/zero_gradient/n37/g7/b64
+PASS helios_ApplyRMSPropV2LambKernel3_f32/nonfinite/n37/g7/b64
+PASS helios_ApplyRMSPropV2LambKernel3_f64/regular/n257/g7/b64
+PASS helios_ApplyRMSPropV2LambKernel3_f64/single_element/n1/g7/b64
+PASS helios_ApplyRMSPropV2LambKernel3_f64/empty/n0/g7/b64
+PASS helios_ApplyRMSPropV2LambKernel3_f64/zero_gradient/n37/g7/b64
+PASS helios_ApplyRMSPropV2LambKernel3_f64/nonfinite/n37/g7/b64
+PASS helios_ApplyRMSPropV2LambKernel3_f64/precision_bits/n37/g7/b64
+PASS helios_DenseUpdate_ADD_f32/regular/n257/g7/b64
+PASS helios_DenseUpdate_ADD_f32/single_element/n1/g7/b64
+PASS helios_DenseUpdate_ADD_f32/empty/n0/g7/b64
+PASS helios_DenseUpdate_ADD_f32/zero_gradient/n37/g7/b64
+PASS helios_DenseUpdate_ADD_f32/nonfinite/n37/g7/b64
+PASS helios_DenseUpdate_ADD_f64/regular/n257/g7/b64
+PASS helios_DenseUpdate_ADD_f64/single_element/n1/g7/b64
+PASS helios_DenseUpdate_ADD_f64/empty/n0/g7/b64
+PASS helios_DenseUpdate_ADD_f64/zero_gradient/n37/g7/b64
+PASS helios_DenseUpdate_ADD_f64/nonfinite/n37/g7/b64
+PASS helios_DenseUpdate_ADD_f64/precision_bits/n37/g7/b64
+PASS helios_DenseUpdate_SUB_f32/regular/n257/g7/b64
+PASS helios_DenseUpdate_SUB_f32/single_element/n1/g7/b64
+PASS helios_DenseUpdate_SUB_f32/empty/n0/g7/b64
+PASS helios_DenseUpdate_SUB_f32/zero_gradient/n37/g7/b64
+PASS helios_DenseUpdate_SUB_f32/nonfinite/n37/g7/b64
+PASS helios_DenseUpdate_SUB_f64/regular/n257/g7/b64
+PASS helios_DenseUpdate_SUB_f64/single_element/n1/g7/b64
+PASS helios_DenseUpdate_SUB_f64/empty/n0/g7/b64
+PASS helios_DenseUpdate_SUB_f64/zero_gradient/n37/g7/b64
+PASS helios_DenseUpdate_SUB_f64/nonfinite/n37/g7/b64
+PASS helios_DenseUpdate_SUB_f64/precision_bits/n37/g7/b64
+PASS helios_DenseUpdate_ASSIGN_f32/regular/n257/g7/b64
+PASS helios_DenseUpdate_ASSIGN_f32/single_element/n1/g7/b64
+PASS helios_DenseUpdate_ASSIGN_f32/empty/n0/g7/b64
+PASS helios_DenseUpdate_ASSIGN_f32/zero_gradient/n37/g7/b64
+PASS helios_DenseUpdate_ASSIGN_f32/nonfinite/n37/g7/b64
+PASS helios_DenseUpdate_ASSIGN_f64/regular/n257/g7/b64
+PASS helios_DenseUpdate_ASSIGN_f64/single_element/n1/g7/b64
+PASS helios_DenseUpdate_ASSIGN_f64/empty/n0/g7/b64
+PASS helios_DenseUpdate_ASSIGN_f64/zero_gradient/n37/g7/b64
+PASS helios_DenseUpdate_ASSIGN_f64/nonfinite/n37/g7/b64
+PASS helios_DenseUpdate_ASSIGN_f64/precision_bits/n37/g7/b64
+PASS Lamb/float32/chain_regular/n2111 ApplyRMSPropV2LambKernel1
+PASS Lamb/float32/chain_regular/n2111 ApplyRMSPropV2LambKernel2
+PASS Lamb/float32/chain_regular/n2111 ApplyRMSPropV2LambKernel3
+PASS Lamb/float32/chain_zero_gradient/n37 ApplyRMSPropV2LambKernel1
+PASS Lamb/float32/chain_zero_gradient/n37 ApplyRMSPropV2LambKernel2
+PASS Lamb/float32/chain_zero_gradient/n37 ApplyRMSPropV2LambKernel3
+PASS Lamb/float32/chain_nonfinite/n257 ApplyRMSPropV2LambKernel1
+PASS Lamb/float32/chain_nonfinite/n257 ApplyRMSPropV2LambKernel2
+PASS Lamb/float32/chain_nonfinite/n257 ApplyRMSPropV2LambKernel3
+PASS Lamb/float64/chain_regular/n2111 ApplyRMSPropV2LambKernel1
+PASS Lamb/float64/chain_regular/n2111 ApplyRMSPropV2LambKernel2
+PASS Lamb/float64/chain_regular/n2111 ApplyRMSPropV2LambKernel3
+PASS Lamb/float64/chain_zero_gradient/n37 ApplyRMSPropV2LambKernel1
+PASS Lamb/float64/chain_zero_gradient/n37 ApplyRMSPropV2LambKernel2
+PASS Lamb/float64/chain_zero_gradient/n37 ApplyRMSPropV2LambKernel3
+PASS Lamb/float64/chain_nonfinite/n257 ApplyRMSPropV2LambKernel1
+PASS Lamb/float64/chain_nonfinite/n257 ApplyRMSPropV2LambKernel2
+PASS Lamb/float64/chain_nonfinite/n257 ApplyRMSPropV2LambKernel3
+PASS: 12 APIs, 26/26 exports, 181 cases; report=/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/build/dense_verification.json

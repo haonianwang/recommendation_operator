@@ -1,0 +1,1338 @@
+{
+  "timestamp": "2026-12-18T10:39:59.797837+00:00",
+  "status": "passed",
+  "counts": {
+    "passed": 1,
+    "failed": 0,
+    "error": 0,
+    "not_run": 0
+  },
+  "oracle_type": "independent NumPy translation of golden CUDA FP32 functors; RMSPropV2 FP64 intermediates",
+  "rtol": 1e-05,
+  "atol": 1e-06,
+  "device": "npu:0",
+  "device_name": "Ascend950PR_9579",
+  "torch": "2.10.0a0+git75cb33e.aml",
+  "torch_npu": "2.10.0.post7.dev20261116",
+  "numpy": "1.26.4",
+  "library": "/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/build/libhelios_sparse_optimizers.so",
+  "library_sha256": "5c8b10731dd437d2a791b2a3a8d61c8a605f103b39f0530e82cec67fa298ae72",
+  "source_sha256": {
+    "golden/trainer/optimizer/cuda/common/cuda_optimizer/cuda_optimizer.h": "ef6aa7903fcc2b4b4741d52c950951af71d2cb7c5935427d5caf970749a32b82",
+    "golden/trainer/optimizer/cuda/common/cuda_utils/cuda_utils.cuh": "2f7e601da89dd11b6f563b136bc33626844f7ef557cbbac85385578fd65dcc77",
+    "src/trainer/optimizer/cuda/common/cuda_optimizer_impl/standalone_config.h": "f65e5dc8c975bdf4482130f6d7e50f7bec301b632f5c36dcaf902d4e7340c05c",
+    "src/tests/verify_sparse.py": "d5c9aef0456a638331eb12a06b491bc6335f6310bb54bf77fc800fcee8f38c25",
+    "golden/trainer/optimizer/cuda/impl/adacount/adacount.h": "7ea1eb48831b1e09267db09a33dd4c1dc049a788fde7320f7cea58e8ad273f70",
+    "golden/trainer/optimizer/cuda/impl/adacount_group_lasso/adacount_group_lasso.h": "83007c96651fc0fa789ef1d228f27095c1adb8d3e4cea61164a9e3ee05c5c0a5",
+    "golden/trainer/optimizer/cuda/impl/adagrad/adagrad.h": "352eae012247e5fcfdddac40869d34610650e0ca9805b9b259853115e63f7ec2",
+    "golden/trainer/optimizer/cuda/impl/adamw/adamw.h": "8212d6af115e22f8b6051251b7acaaf7854b21463b18e96f83132d89f3d36d18",
+    "golden/trainer/optimizer/cuda/impl/adanorm/adanorm.h": "cdfde5536a13109679d33ef4cfc6b434020d5415ba9d05f23644e039aed44342",
+    "golden/trainer/optimizer/cuda/impl/assign/assign.h": "8a5e614c86a6a5fa019d2e7d95717dcf22a96837f000c9ed6f699a6514d652b0",
+    "golden/trainer/optimizer/cuda/impl/ftrl/ftrl.h": "0e6e843612ffcc1f72d085ec91c0dc38ebdb7759e4a39bd9b32763c488d455d8",
+    "golden/trainer/optimizer/cuda/impl/ftrl_group_lasso/ftrl_group_lasso.h": "b4aa3550dbc8f1720437c1403ebfd4b25b35a49197c1b0ddcc62c56bec45c9bf",
+    "golden/trainer/optimizer/cuda/impl/ftrl_vec/ftrl_vec.h": "2c3e6522eeb32709cc8ed12f23624acc2f74845fd464da9a973761d3b7fc2cb9",
+    "golden/trainer/optimizer/cuda/impl/moving_average/moving_average.h": "0992703a606620a628b575fb9f7f5760fe053aac08f8c1b9b89c365bf198dcfc",
+    "golden/trainer/optimizer/cuda/impl/rmsprop_v2/rmsprop_v2.h": "7b2645675b79064a674213900a5f70cf06d38e6692994c541e02fa851f0f9997",
+    "golden/trainer/optimizer/cuda/impl/sgd/sgd.h": "3c3c2d7b9eb75a47dd46776af13b4637c58451115a2ea1b0072eccfb60a06241"
+  },
+  "config_abi": "standalone_config.h, NOT Erdos ABI",
+  "config_layouts": {
+    "adacount": {
+      "size": 20,
+      "fields": {
+        "init_state_value": {
+          "offset": 0,
+          "size": 4
+        },
+        "clip_state_value": {
+          "offset": 4,
+          "size": 4
+        },
+        "weight_decay": {
+          "offset": 8,
+          "size": 4
+        },
+        "ignore_zero_grad": {
+          "offset": 12,
+          "size": 1
+        },
+        "nan_log_interval": {
+          "offset": 16,
+          "size": 4
+        }
+      }
+    },
+    "adacount_group_lasso": {
+      "size": 32,
+      "fields": {
+        "weight_dim": {
+          "offset": 0,
+          "size": 8
+        },
+        "lambda1": {
+          "offset": 8,
+          "size": 4
+        },
+        "lambda2": {
+          "offset": 12,
+          "size": 4
+        },
+        "epsilon": {
+          "offset": 16,
+          "size": 4
+        },
+        "is_group_normalize": {
+          "offset": 20,
+          "size": 1
+        },
+        "nan_log_interval": {
+          "offset": 24,
+          "size": 4
+        }
+      }
+    },
+    "adagrad": {
+      "size": 20,
+      "fields": {
+        "init_state_value": {
+          "offset": 0,
+          "size": 4
+        },
+        "clip_state_value": {
+          "offset": 4,
+          "size": 4
+        },
+        "weight_decay": {
+          "offset": 8,
+          "size": 4
+        },
+        "ignore_zero_grad": {
+          "offset": 12,
+          "size": 1
+        },
+        "nan_log_interval": {
+          "offset": 16,
+          "size": 4
+        }
+      }
+    },
+    "adamw": {
+      "size": 20,
+      "fields": {
+        "weight_decay": {
+          "offset": 0,
+          "size": 4
+        },
+        "beta1": {
+          "offset": 4,
+          "size": 4
+        },
+        "beta2": {
+          "offset": 8,
+          "size": 4
+        },
+        "epsilon": {
+          "offset": 12,
+          "size": 4
+        },
+        "nan_log_interval": {
+          "offset": 16,
+          "size": 4
+        }
+      }
+    },
+    "adanorm": {
+      "size": 48,
+      "fields": {
+        "init_state_value": {
+          "offset": 0,
+          "size": 4
+        },
+        "clip_state_value": {
+          "offset": 4,
+          "size": 4
+        },
+        "weight_decay": {
+          "offset": 8,
+          "size": 4
+        },
+        "ignore_zero_grad": {
+          "offset": 12,
+          "size": 1
+        },
+        "nan_log_interval": {
+          "offset": 16,
+          "size": 4
+        },
+        "norm_reduce_size": {
+          "offset": 24,
+          "size": 8
+        },
+        "weight_dim": {
+          "offset": 32,
+          "size": 8
+        },
+        "max_reduce": {
+          "offset": 40,
+          "size": 1
+        }
+      }
+    },
+    "assign": {
+      "size": 1,
+      "fields": {
+        "_reserved": {
+          "offset": 0,
+          "size": 1
+        }
+      }
+    },
+    "ftrl": {
+      "size": 24,
+      "fields": {
+        "clip_state_value": {
+          "offset": 0,
+          "size": 4
+        },
+        "const_bias": {
+          "offset": 4,
+          "size": 4
+        },
+        "lambda1": {
+          "offset": 8,
+          "size": 4
+        },
+        "lambda2": {
+          "offset": 12,
+          "size": 4
+        },
+        "epsilon": {
+          "offset": 16,
+          "size": 4
+        },
+        "nan_log_interval": {
+          "offset": 20,
+          "size": 4
+        }
+      }
+    },
+    "ftrl_group_lasso": {
+      "size": 32,
+      "fields": {
+        "weight_dim": {
+          "offset": 0,
+          "size": 8
+        },
+        "lambda1": {
+          "offset": 8,
+          "size": 4
+        },
+        "lambda2": {
+          "offset": 12,
+          "size": 4
+        },
+        "epsilon": {
+          "offset": 16,
+          "size": 4
+        },
+        "is_group_normalize": {
+          "offset": 20,
+          "size": 1
+        },
+        "nan_log_interval": {
+          "offset": 24,
+          "size": 4
+        }
+      }
+    },
+    "ftrl_vec": {
+      "size": 24,
+      "fields": {
+        "clip_state_value": {
+          "offset": 0,
+          "size": 4
+        },
+        "const_bias": {
+          "offset": 4,
+          "size": 4
+        },
+        "lambda1": {
+          "offset": 8,
+          "size": 4
+        },
+        "lambda2": {
+          "offset": 12,
+          "size": 4
+        },
+        "epsilon": {
+          "offset": 16,
+          "size": 4
+        },
+        "nan_log_interval": {
+          "offset": 20,
+          "size": 4
+        }
+      }
+    },
+    "moving_average": {
+      "size": 8,
+      "fields": {
+        "momentum": {
+          "offset": 0,
+          "size": 4
+        },
+        "fid_cnt_normalization": {
+          "offset": 4,
+          "size": 1
+        }
+      }
+    },
+    "rmsprop_v2": {
+      "size": 20,
+      "fields": {
+        "beta2": {
+          "offset": 0,
+          "size": 4
+        },
+        "weight_decay": {
+          "offset": 4,
+          "size": 4
+        },
+        "epsilon": {
+          "offset": 8,
+          "size": 4
+        },
+        "ignore_zero_grad": {
+          "offset": 12,
+          "size": 1
+        },
+        "nan_log_interval": {
+          "offset": 16,
+          "size": 4
+        }
+      }
+    },
+    "sgd": {
+      "size": 8,
+      "fields": {
+        "weight_decay": {
+          "offset": 0,
+          "size": 4
+        },
+        "nan_log_interval": {
+          "offset": 4,
+          "size": 4
+        }
+      }
+    }
+  },
+  "coverage": {
+    "required_named_functions": 36,
+    "passed_named_functions": 3,
+    "complete": false,
+    "selected_complete": true,
+    "selected_required_functions": [
+      "helios_sparse_ftrl_get_f32",
+      "helios_sparse_ftrl_init_f32",
+      "helios_sparse_ftrl_update_f32"
+    ],
+    "functions": {
+      "helios_sparse_init": {
+        "attempted": 0,
+        "passed": 0,
+        "failed": 0,
+        "error": 0,
+        "max_abs_error": 0.0,
+        "max_rel_error": 0.0,
+        "oracle_type": "independent NumPy translation of golden CUDA FP32 functors; RMSPropV2 FP64 intermediates",
+        "rtol": 1e-05,
+        "atol": 1e-06
+      },
+      "helios_sparse_adacount_init_f32": {
+        "attempted": 0,
+        "passed": 0,
+        "failed": 0,
+        "error": 0,
+        "max_abs_error": 0.0,
+        "max_rel_error": 0.0,
+        "oracle_type": "independent NumPy translation of golden CUDA FP32 functors; RMSPropV2 FP64 intermediates",
+        "rtol": 1e-05,
+        "atol": 1e-06
+      },
+      "helios_sparse_adacount_group_lasso_init_f32": {
+        "attempted": 0,
+        "passed": 0,
+        "failed": 0,
+        "error": 0,
+        "max_abs_error": 0.0,
+        "max_rel_error": 0.0,
+        "oracle_type": "independent NumPy translation of golden CUDA FP32 functors; RMSPropV2 FP64 intermediates",
+        "rtol": 1e-05,
+        "atol": 1e-06
+      },
+      "helios_sparse_adagrad_init_f32": {
+        "attempted": 0,
+        "passed": 0,
+        "failed": 0,
+        "error": 0,
+        "max_abs_error": 0.0,
+        "max_rel_error": 0.0,
+        "oracle_type": "independent NumPy translation of golden CUDA FP32 functors; RMSPropV2 FP64 intermediates",
+        "rtol": 1e-05,
+        "atol": 1e-06
+      },
+      "helios_sparse_adamw_init_f32": {
+        "attempted": 0,
+        "passed": 0,
+        "failed": 0,
+        "error": 0,
+        "max_abs_error": 0.0,
+        "max_rel_error": 0.0,
+        "oracle_type": "independent NumPy translation of golden CUDA FP32 functors; RMSPropV2 FP64 intermediates",
+        "rtol": 1e-05,
+        "atol": 1e-06
+      },
+      "helios_sparse_adanorm_init_f32": {
+        "attempted": 0,
+        "passed": 0,
+        "failed": 0,
+        "error": 0,
+        "max_abs_error": 0.0,
+        "max_rel_error": 0.0,
+        "oracle_type": "independent NumPy translation of golden CUDA FP32 functors; RMSPropV2 FP64 intermediates",
+        "rtol": 1e-05,
+        "atol": 1e-06
+      },
+      "helios_sparse_assign_init_f32": {
+        "attempted": 0,
+        "passed": 0,
+        "failed": 0,
+        "error": 0,
+        "max_abs_error": 0.0,
+        "max_rel_error": 0.0,
+        "oracle_type": "independent NumPy translation of golden CUDA FP32 functors; RMSPropV2 FP64 intermediates",
+        "rtol": 1e-05,
+        "atol": 1e-06
+      },
+      "helios_sparse_ftrl_init_f32": {
+        "attempted": 1,
+        "passed": 1,
+        "failed": 0,
+        "error": 0,
+        "max_abs_error": 0.0,
+        "max_rel_error": 0.0,
+        "oracle_type": "independent NumPy translation of golden CUDA FP32 functors; RMSPropV2 FP64 intermediates",
+        "rtol": 1e-05,
+        "atol": 1e-06
+      },
+      "helios_sparse_ftrl_group_lasso_init_f32": {
+        "attempted": 0,
+        "passed": 0,
+        "failed": 0,
+        "error": 0,
+        "max_abs_error": 0.0,
+        "max_rel_error": 0.0,
+        "oracle_type": "independent NumPy translation of golden CUDA FP32 functors; RMSPropV2 FP64 intermediates",
+        "rtol": 1e-05,
+        "atol": 1e-06
+      },
+      "helios_sparse_ftrl_vec_init_f32": {
+        "attempted": 0,
+        "passed": 0,
+        "failed": 0,
+        "error": 0,
+        "max_abs_error": 0.0,
+        "max_rel_error": 0.0,
+        "oracle_type": "independent NumPy translation of golden CUDA FP32 functors; RMSPropV2 FP64 intermediates",
+        "rtol": 1e-05,
+        "atol": 1e-06
+      },
+      "helios_sparse_moving_average_init_f32": {
+        "attempted": 0,
+        "passed": 0,
+        "failed": 0,
+        "error": 0,
+        "max_abs_error": 0.0,
+        "max_rel_error": 0.0,
+        "oracle_type": "independent NumPy translation of golden CUDA FP32 functors; RMSPropV2 FP64 intermediates",
+        "rtol": 1e-05,
+        "atol": 1e-06
+      },
+      "helios_sparse_rmsprop_v2_init_f32": {
+        "attempted": 0,
+        "passed": 0,
+        "failed": 0,
+        "error": 0,
+        "max_abs_error": 0.0,
+        "max_rel_error": 0.0,
+        "oracle_type": "independent NumPy translation of golden CUDA FP32 functors; RMSPropV2 FP64 intermediates",
+        "rtol": 1e-05,
+        "atol": 1e-06
+      },
+      "helios_sparse_sgd_init_f32": {
+        "attempted": 0,
+        "passed": 0,
+        "failed": 0,
+        "error": 0,
+        "max_abs_error": 0.0,
+        "max_rel_error": 0.0,
+        "oracle_type": "independent NumPy translation of golden CUDA FP32 functors; RMSPropV2 FP64 intermediates",
+        "rtol": 1e-05,
+        "atol": 1e-06
+      },
+      "helios_sparse_get": {
+        "attempted": 0,
+        "passed": 0,
+        "failed": 0,
+        "error": 0,
+        "max_abs_error": 0.0,
+        "max_rel_error": 0.0,
+        "oracle_type": "independent NumPy translation of golden CUDA FP32 functors; RMSPropV2 FP64 intermediates",
+        "rtol": 1e-05,
+        "atol": 1e-06
+      },
+      "helios_sparse_adacount_get_f32": {
+        "attempted": 0,
+        "passed": 0,
+        "failed": 0,
+        "error": 0,
+        "max_abs_error": 0.0,
+        "max_rel_error": 0.0,
+        "oracle_type": "independent NumPy translation of golden CUDA FP32 functors; RMSPropV2 FP64 intermediates",
+        "rtol": 1e-05,
+        "atol": 1e-06
+      },
+      "helios_sparse_adacount_group_lasso_get_f32": {
+        "attempted": 0,
+        "passed": 0,
+        "failed": 0,
+        "error": 0,
+        "max_abs_error": 0.0,
+        "max_rel_error": 0.0,
+        "oracle_type": "independent NumPy translation of golden CUDA FP32 functors; RMSPropV2 FP64 intermediates",
+        "rtol": 1e-05,
+        "atol": 1e-06
+      },
+      "helios_sparse_adagrad_get_f32": {
+        "attempted": 0,
+        "passed": 0,
+        "failed": 0,
+        "error": 0,
+        "max_abs_error": 0.0,
+        "max_rel_error": 0.0,
+        "oracle_type": "independent NumPy translation of golden CUDA FP32 functors; RMSPropV2 FP64 intermediates",
+        "rtol": 1e-05,
+        "atol": 1e-06
+      },
+      "helios_sparse_adamw_get_f32": {
+        "attempted": 0,
+        "passed": 0,
+        "failed": 0,
+        "error": 0,
+        "max_abs_error": 0.0,
+        "max_rel_error": 0.0,
+        "oracle_type": "independent NumPy translation of golden CUDA FP32 functors; RMSPropV2 FP64 intermediates",
+        "rtol": 1e-05,
+        "atol": 1e-06
+      },
+      "helios_sparse_adanorm_get_f32": {
+        "attempted": 0,
+        "passed": 0,
+        "failed": 0,
+        "error": 0,
+        "max_abs_error": 0.0,
+        "max_rel_error": 0.0,
+        "oracle_type": "independent NumPy translation of golden CUDA FP32 functors; RMSPropV2 FP64 intermediates",
+        "rtol": 1e-05,
+        "atol": 1e-06
+      },
+      "helios_sparse_assign_get_f32": {
+        "attempted": 0,
+        "passed": 0,
+        "failed": 0,
+        "error": 0,
+        "max_abs_error": 0.0,
+        "max_rel_error": 0.0,
+        "oracle_type": "independent NumPy translation of golden CUDA FP32 functors; RMSPropV2 FP64 intermediates",
+        "rtol": 1e-05,
+        "atol": 1e-06
+      },
+      "helios_sparse_ftrl_get_f32": {
+        "attempted": 4,
+        "passed": 4,
+        "failed": 0,
+        "error": 0,
+        "max_abs_error": 1.341104507446289e-07,
+        "max_rel_error": 2.575231958029708e-06,
+        "oracle_type": "independent NumPy translation of golden CUDA FP32 functors; RMSPropV2 FP64 intermediates",
+        "rtol": 1e-05,
+        "atol": 1e-06
+      },
+      "helios_sparse_ftrl_group_lasso_get_f32": {
+        "attempted": 0,
+        "passed": 0,
+        "failed": 0,
+        "error": 0,
+        "max_abs_error": 0.0,
+        "max_rel_error": 0.0,
+        "oracle_type": "independent NumPy translation of golden CUDA FP32 functors; RMSPropV2 FP64 intermediates",
+        "rtol": 1e-05,
+        "atol": 1e-06
+      },
+      "helios_sparse_ftrl_vec_get_f32": {
+        "attempted": 0,
+        "passed": 0,
+        "failed": 0,
+        "error": 0,
+        "max_abs_error": 0.0,
+        "max_rel_error": 0.0,
+        "oracle_type": "independent NumPy translation of golden CUDA FP32 functors; RMSPropV2 FP64 intermediates",
+        "rtol": 1e-05,
+        "atol": 1e-06
+      },
+      "helios_sparse_moving_average_get_f32": {
+        "attempted": 0,
+        "passed": 0,
+        "failed": 0,
+        "error": 0,
+        "max_abs_error": 0.0,
+        "max_rel_error": 0.0,
+        "oracle_type": "independent NumPy translation of golden CUDA FP32 functors; RMSPropV2 FP64 intermediates",
+        "rtol": 1e-05,
+        "atol": 1e-06
+      },
+      "helios_sparse_rmsprop_v2_get_f32": {
+        "attempted": 0,
+        "passed": 0,
+        "failed": 0,
+        "error": 0,
+        "max_abs_error": 0.0,
+        "max_rel_error": 0.0,
+        "oracle_type": "independent NumPy translation of golden CUDA FP32 functors; RMSPropV2 FP64 intermediates",
+        "rtol": 1e-05,
+        "atol": 1e-06
+      },
+      "helios_sparse_sgd_get_f32": {
+        "attempted": 0,
+        "passed": 0,
+        "failed": 0,
+        "error": 0,
+        "max_abs_error": 0.0,
+        "max_rel_error": 0.0,
+        "oracle_type": "independent NumPy translation of golden CUDA FP32 functors; RMSPropV2 FP64 intermediates",
+        "rtol": 1e-05,
+        "atol": 1e-06
+      },
+      "helios_sparse_update": {
+        "attempted": 0,
+        "passed": 0,
+        "failed": 0,
+        "error": 0,
+        "max_abs_error": 0.0,
+        "max_rel_error": 0.0,
+        "oracle_type": "independent NumPy translation of golden CUDA FP32 functors; RMSPropV2 FP64 intermediates",
+        "rtol": 1e-05,
+        "atol": 1e-06
+      },
+      "helios_sparse_adacount_update_f32": {
+        "attempted": 0,
+        "passed": 0,
+        "failed": 0,
+        "error": 0,
+        "max_abs_error": 0.0,
+        "max_rel_error": 0.0,
+        "oracle_type": "independent NumPy translation of golden CUDA FP32 functors; RMSPropV2 FP64 intermediates",
+        "rtol": 1e-05,
+        "atol": 1e-06
+      },
+      "helios_sparse_adacount_group_lasso_update_f32": {
+        "attempted": 0,
+        "passed": 0,
+        "failed": 0,
+        "error": 0,
+        "max_abs_error": 0.0,
+        "max_rel_error": 0.0,
+        "oracle_type": "independent NumPy translation of golden CUDA FP32 functors; RMSPropV2 FP64 intermediates",
+        "rtol": 1e-05,
+        "atol": 1e-06
+      },
+      "helios_sparse_adagrad_update_f32": {
+        "attempted": 0,
+        "passed": 0,
+        "failed": 0,
+        "error": 0,
+        "max_abs_error": 0.0,
+        "max_rel_error": 0.0,
+        "oracle_type": "independent NumPy translation of golden CUDA FP32 functors; RMSPropV2 FP64 intermediates",
+        "rtol": 1e-05,
+        "atol": 1e-06
+      },
+      "helios_sparse_adamw_update_f32": {
+        "attempted": 0,
+        "passed": 0,
+        "failed": 0,
+        "error": 0,
+        "max_abs_error": 0.0,
+        "max_rel_error": 0.0,
+        "oracle_type": "independent NumPy translation of golden CUDA FP32 functors; RMSPropV2 FP64 intermediates",
+        "rtol": 1e-05,
+        "atol": 1e-06
+      },
+      "helios_sparse_adanorm_update_f32": {
+        "attempted": 0,
+        "passed": 0,
+        "failed": 0,
+        "error": 0,
+        "max_abs_error": 0.0,
+        "max_rel_error": 0.0,
+        "oracle_type": "independent NumPy translation of golden CUDA FP32 functors; RMSPropV2 FP64 intermediates",
+        "rtol": 1e-05,
+        "atol": 1e-06
+      },
+      "helios_sparse_assign_update_f32": {
+        "attempted": 0,
+        "passed": 0,
+        "failed": 0,
+        "error": 0,
+        "max_abs_error": 0.0,
+        "max_rel_error": 0.0,
+        "oracle_type": "independent NumPy translation of golden CUDA FP32 functors; RMSPropV2 FP64 intermediates",
+        "rtol": 1e-05,
+        "atol": 1e-06
+      },
+      "helios_sparse_ftrl_update_f32": {
+        "attempted": 3,
+        "passed": 3,
+        "failed": 0,
+        "error": 0,
+        "max_abs_error": 1.341104507446289e-07,
+        "max_rel_error": 2.575231958029708e-06,
+        "oracle_type": "independent NumPy translation of golden CUDA FP32 functors; RMSPropV2 FP64 intermediates",
+        "rtol": 1e-05,
+        "atol": 1e-06
+      },
+      "helios_sparse_ftrl_group_lasso_update_f32": {
+        "attempted": 0,
+        "passed": 0,
+        "failed": 0,
+        "error": 0,
+        "max_abs_error": 0.0,
+        "max_rel_error": 0.0,
+        "oracle_type": "independent NumPy translation of golden CUDA FP32 functors; RMSPropV2 FP64 intermediates",
+        "rtol": 1e-05,
+        "atol": 1e-06
+      },
+      "helios_sparse_ftrl_vec_update_f32": {
+        "attempted": 0,
+        "passed": 0,
+        "failed": 0,
+        "error": 0,
+        "max_abs_error": 0.0,
+        "max_rel_error": 0.0,
+        "oracle_type": "independent NumPy translation of golden CUDA FP32 functors; RMSPropV2 FP64 intermediates",
+        "rtol": 1e-05,
+        "atol": 1e-06
+      },
+      "helios_sparse_moving_average_update_f32": {
+        "attempted": 0,
+        "passed": 0,
+        "failed": 0,
+        "error": 0,
+        "max_abs_error": 0.0,
+        "max_rel_error": 0.0,
+        "oracle_type": "independent NumPy translation of golden CUDA FP32 functors; RMSPropV2 FP64 intermediates",
+        "rtol": 1e-05,
+        "atol": 1e-06
+      },
+      "helios_sparse_rmsprop_v2_update_f32": {
+        "attempted": 0,
+        "passed": 0,
+        "failed": 0,
+        "error": 0,
+        "max_abs_error": 0.0,
+        "max_rel_error": 0.0,
+        "oracle_type": "independent NumPy translation of golden CUDA FP32 functors; RMSPropV2 FP64 intermediates",
+        "rtol": 1e-05,
+        "atol": 1e-06
+      },
+      "helios_sparse_sgd_update_f32": {
+        "attempted": 0,
+        "passed": 0,
+        "failed": 0,
+        "error": 0,
+        "max_abs_error": 0.0,
+        "max_rel_error": 0.0,
+        "oracle_type": "independent NumPy translation of golden CUDA FP32 functors; RMSPropV2 FP64 intermediates",
+        "rtol": 1e-05,
+        "atol": 1e-06
+      }
+    }
+  },
+  "selection": {
+    "algorithm": [
+      "ftrl"
+    ],
+    "case": [
+      "finite_dim_1"
+    ],
+    "selected_cases": 1,
+    "full_suite": false
+  },
+  "context_failure_groups": [],
+  "input_checks": "copy/read-only/rejected-write bits use actual prelaunch snapshots; cumulative and per-call independent NumPy math both use unchanged tolerances",
+  "cases": [
+    {
+      "algorithm": "ftrl",
+      "kind": 6,
+      "name": "finite_dim_1",
+      "rows": 3,
+      "dim": 1,
+      "steps": 3,
+      "queue_count": 0,
+      "update_by_avg": false,
+      "ignore_zero_rows": false,
+      "stored_weights": true,
+      "oracle_type": "independent NumPy translation of golden CUDA FP32 functors; RMSPropV2 FP64 intermediates",
+      "config": {
+        "clip_state_value": 0.0,
+        "const_bias": 0.03999999910593033,
+        "lambda1": 0.07999999821186066,
+        "lambda2": 0.11999999731779099,
+        "epsilon": 0.029999999329447746,
+        "nan_log_interval": 1
+      },
+      "apis": [
+        "helios_sparse_ftrl_init_f32",
+        "helios_sparse_ftrl_get_f32",
+        "helios_sparse_ftrl_update_f32"
+      ],
+      "metrics": {
+        "weights": {
+          "max_abs_error": 5.960464477539063e-08,
+          "max_rel_error": 2.575231958029708e-06
+        },
+        "grads": {
+          "max_abs_error": 0.0,
+          "max_rel_error": 0.0
+        },
+        "output": {
+          "max_abs_error": 5.960464477539063e-08,
+          "max_rel_error": 2.575231958029708e-06
+        },
+        "flags": {
+          "max_abs_error": 0.0,
+          "max_rel_error": 0.0
+        },
+        "state0": {
+          "max_abs_error": 0.0,
+          "max_rel_error": 0.0
+        },
+        "state1": {
+          "max_abs_error": 1.341104507446289e-07,
+          "max_rel_error": 9.034363284877626e-07
+        },
+        "local_input_output": {
+          "max_abs_error": 0.0,
+          "max_rel_error": 0.0
+        },
+        "local_input_flags": {
+          "max_abs_error": 0.0,
+          "max_rel_error": 0.0
+        },
+        "local_input_weights": {
+          "max_abs_error": 5.960464477539063e-08,
+          "max_rel_error": 2.0148352318118304e-07
+        },
+        "local_input_grads": {
+          "max_abs_error": 0.0,
+          "max_rel_error": 0.0
+        },
+        "local_input_state0": {
+          "max_abs_error": 0.0,
+          "max_rel_error": 0.0
+        },
+        "local_input_state1": {
+          "max_abs_error": 8.940696716308594e-08,
+          "max_rel_error": 2.3420763302974038e-07
+        }
+      },
+      "step_metrics": [
+        {
+          "api": "helios_sparse_ftrl_init_f32",
+          "step": 0,
+          "metrics": {
+            "weights": {
+              "max_abs_error": 0.0,
+              "max_rel_error": 0.0,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "grads": {
+              "max_abs_error": 0.0,
+              "max_rel_error": 0.0,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "output": {
+              "max_abs_error": 0.0,
+              "max_rel_error": 0.0,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "flags": {
+              "max_abs_error": 0.0,
+              "max_rel_error": 0.0,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "state0": {
+              "max_abs_error": 0.0,
+              "max_rel_error": 0.0,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "state1": {
+              "max_abs_error": 0.0,
+              "max_rel_error": 0.0,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            }
+          }
+        },
+        {
+          "api": "helios_sparse_ftrl_get_f32",
+          "step": 0,
+          "metrics": {
+            "weights": {
+              "max_abs_error": 0.0,
+              "max_rel_error": 0.0,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "grads": {
+              "max_abs_error": 0.0,
+              "max_rel_error": 0.0,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "output": {
+              "max_abs_error": 0.0,
+              "max_rel_error": 0.0,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "local_input_output": {
+              "max_abs_error": 0.0,
+              "max_rel_error": 0.0,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "flags": {
+              "max_abs_error": 0.0,
+              "max_rel_error": 0.0,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "local_input_flags": {
+              "max_abs_error": 0.0,
+              "max_rel_error": 0.0,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "state0": {
+              "max_abs_error": 0.0,
+              "max_rel_error": 0.0,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "state1": {
+              "max_abs_error": 0.0,
+              "max_rel_error": 0.0,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            }
+          }
+        },
+        {
+          "api": "helios_sparse_ftrl_update_f32",
+          "step": 1,
+          "metrics": {
+            "weights": {
+              "max_abs_error": 2.9802322387695312e-08,
+              "max_rel_error": 2.0148352318118304e-07,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "local_input_weights": {
+              "max_abs_error": 2.9802322387695312e-08,
+              "max_rel_error": 2.0148352318118304e-07,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "grads": {
+              "max_abs_error": 0.0,
+              "max_rel_error": 0.0,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "local_input_grads": {
+              "max_abs_error": 0.0,
+              "max_rel_error": 0.0,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "output": {
+              "max_abs_error": 0.0,
+              "max_rel_error": 0.0,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "flags": {
+              "max_abs_error": 0.0,
+              "max_rel_error": 0.0,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "local_input_flags": {
+              "max_abs_error": 0.0,
+              "max_rel_error": 0.0,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "state0": {
+              "max_abs_error": 0.0,
+              "max_rel_error": 0.0,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "local_input_state0": {
+              "max_abs_error": 0.0,
+              "max_rel_error": 0.0,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "state1": {
+              "max_abs_error": 8.940696716308594e-08,
+              "max_rel_error": 2.3420763302974038e-07,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "local_input_state1": {
+              "max_abs_error": 8.940696716308594e-08,
+              "max_rel_error": 2.3420763302974038e-07,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            }
+          }
+        },
+        {
+          "api": "helios_sparse_ftrl_get_f32",
+          "step": 1,
+          "metrics": {
+            "weights": {
+              "max_abs_error": 2.9802322387695312e-08,
+              "max_rel_error": 2.0148352318118304e-07,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "grads": {
+              "max_abs_error": 0.0,
+              "max_rel_error": 0.0,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "output": {
+              "max_abs_error": 2.9802322387695312e-08,
+              "max_rel_error": 2.0148352318118304e-07,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "local_input_output": {
+              "max_abs_error": 0.0,
+              "max_rel_error": 0.0,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "flags": {
+              "max_abs_error": 0.0,
+              "max_rel_error": 0.0,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "local_input_flags": {
+              "max_abs_error": 0.0,
+              "max_rel_error": 0.0,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "state0": {
+              "max_abs_error": 0.0,
+              "max_rel_error": 0.0,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "state1": {
+              "max_abs_error": 8.940696716308594e-08,
+              "max_rel_error": 2.3420763302974038e-07,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            }
+          }
+        },
+        {
+          "api": "helios_sparse_ftrl_update_f32",
+          "step": 2,
+          "metrics": {
+            "weights": {
+              "max_abs_error": 1.0011717677116394e-08,
+              "max_rel_error": 2.575231958029708e-06,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "local_input_weights": {
+              "max_abs_error": 0.0,
+              "max_rel_error": 0.0,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "grads": {
+              "max_abs_error": 0.0,
+              "max_rel_error": 0.0,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "local_input_grads": {
+              "max_abs_error": 0.0,
+              "max_rel_error": 0.0,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "output": {
+              "max_abs_error": 2.9802322387695312e-08,
+              "max_rel_error": 2.0148352318118304e-07,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "flags": {
+              "max_abs_error": 0.0,
+              "max_rel_error": 0.0,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "local_input_flags": {
+              "max_abs_error": 0.0,
+              "max_rel_error": 0.0,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "state0": {
+              "max_abs_error": 0.0,
+              "max_rel_error": 0.0,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "local_input_state0": {
+              "max_abs_error": 0.0,
+              "max_rel_error": 0.0,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "state1": {
+              "max_abs_error": 1.1175870895385742e-07,
+              "max_rel_error": 9.034363284877626e-07,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "local_input_state1": {
+              "max_abs_error": 0.0,
+              "max_rel_error": 0.0,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            }
+          }
+        },
+        {
+          "api": "helios_sparse_ftrl_get_f32",
+          "step": 2,
+          "metrics": {
+            "weights": {
+              "max_abs_error": 1.0011717677116394e-08,
+              "max_rel_error": 2.575231958029708e-06,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "grads": {
+              "max_abs_error": 0.0,
+              "max_rel_error": 0.0,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "output": {
+              "max_abs_error": 1.0011717677116394e-08,
+              "max_rel_error": 2.575231958029708e-06,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "local_input_output": {
+              "max_abs_error": 0.0,
+              "max_rel_error": 0.0,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "flags": {
+              "max_abs_error": 0.0,
+              "max_rel_error": 0.0,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "local_input_flags": {
+              "max_abs_error": 0.0,
+              "max_rel_error": 0.0,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "state0": {
+              "max_abs_error": 0.0,
+              "max_rel_error": 0.0,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "state1": {
+              "max_abs_error": 1.1175870895385742e-07,
+              "max_rel_error": 9.034363284877626e-07,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            }
+          }
+        },
+        {
+          "api": "helios_sparse_ftrl_update_f32",
+          "step": 3,
+          "metrics": {
+            "weights": {
+              "max_abs_error": 5.960464477539063e-08,
+              "max_rel_error": 8.761266092155935e-07,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "local_input_weights": {
+              "max_abs_error": 5.960464477539063e-08,
+              "max_rel_error": 1.1156838031607991e-07,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "grads": {
+              "max_abs_error": 0.0,
+              "max_rel_error": 0.0,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "local_input_grads": {
+              "max_abs_error": 0.0,
+              "max_rel_error": 0.0,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "output": {
+              "max_abs_error": 1.0011717677116394e-08,
+              "max_rel_error": 2.575231958029708e-06,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "flags": {
+              "max_abs_error": 0.0,
+              "max_rel_error": 0.0,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "local_input_flags": {
+              "max_abs_error": 0.0,
+              "max_rel_error": 0.0,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "state0": {
+              "max_abs_error": 0.0,
+              "max_rel_error": 0.0,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "local_input_state0": {
+              "max_abs_error": 0.0,
+              "max_rel_error": 0.0,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "state1": {
+              "max_abs_error": 1.341104507446289e-07,
+              "max_rel_error": 5.609002074395934e-07,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "local_input_state1": {
+              "max_abs_error": 0.0,
+              "max_rel_error": 0.0,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            }
+          }
+        },
+        {
+          "api": "helios_sparse_ftrl_get_f32",
+          "step": 3,
+          "metrics": {
+            "weights": {
+              "max_abs_error": 5.960464477539063e-08,
+              "max_rel_error": 8.761266092155935e-07,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "grads": {
+              "max_abs_error": 0.0,
+              "max_rel_error": 0.0,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "output": {
+              "max_abs_error": 5.960464477539063e-08,
+              "max_rel_error": 8.761266092155935e-07,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "local_input_output": {
+              "max_abs_error": 0.0,
+              "max_rel_error": 0.0,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "flags": {
+              "max_abs_error": 0.0,
+              "max_rel_error": 0.0,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "local_input_flags": {
+              "max_abs_error": 0.0,
+              "max_rel_error": 0.0,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "state0": {
+              "max_abs_error": 0.0,
+              "max_rel_error": 0.0,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            },
+            "state1": {
+              "max_abs_error": 1.341104507446289e-07,
+              "max_rel_error": 5.609002074395934e-07,
+              "finite_values": 3,
+              "nonfinite_values": 0
+            }
+          }
+        }
+      ],
+      "status": "passed"
+    }
+  ]
+}

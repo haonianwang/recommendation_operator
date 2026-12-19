@@ -1,0 +1,4 @@
+e3520c1ee57729bec7fcdba7ccd07aa04c607b6ad6a28fe8086afcee0ee1065c  src/include/helios/compat.h
+86a733bc8a629e6fa80d517a9d1380fbe219e70471c64611fd279656637c8c8f  src/include/helios/curand_compat.h
+a8ccbe500faf227cf055ce0894ed04f0e417d38745f6900d220169c181c4dfc1  src/include/helios/fp64.h
+e5ce49a0900fe1f8a4d96476f9dd118ab5e3c925d411459335b123c36a338de2  src/third_party/softfloat/softfloat_inline.h

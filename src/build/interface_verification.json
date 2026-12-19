@@ -1,0 +1,399 @@
+{
+  "status": "passed",
+  "kernel_definition_records": 30,
+  "unique_kernel_names": 30,
+  "missing_source_files": [],
+  "records": [
+    {
+      "source": "optimizer/tensorflow/adamom_op/adamom_op.cu",
+      "kernel": "ApplyAdaMomKernel",
+      "ascend_source": "optimizer/tensorflow/adamom_op/adamom_op.asc",
+      "ascend_kernel": "ApplyAdaMomKernel",
+      "original_parameters": [
+        "int32_t data_dim,T*weights,T*ms,T*vs,T*v_bias_corrections,const T*const lr_,const T*const beta1_,const T*const beta2_,const T*const epsilon_,const T*const weight_decay_,const T*grads,int nan_log_interval"
+      ],
+      "ascend_parameters": [
+        "int32_t data_dim,T*weights,T*ms,T*vs,T*v_bias_corrections,const T*const lr_,const T*const beta1_,const T*const beta2_,const T*const epsilon_,const T*const weight_decay_,const T*grads,int nan_log_interval"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "source": "optimizer/tensorflow/adanest_op/adanest_op.cu",
+      "kernel": "ApplyAdaNestKernel",
+      "ascend_source": "optimizer/tensorflow/adanest_op/adanest_op.asc",
+      "ascend_kernel": "ApplyAdaNestKernel",
+      "original_parameters": [
+        "int32_t data_dim,T*weights,T*ms,T*vs,T*g_prevs,const T*const beta1_power,const T*const beta2_power,const T*const lr_,const T*const beta1_,const T*const beta2_,const T*const delta_,const T*const epsilon_,const T*const weight_decay_,const T*grads,int nan_log_interval"
+      ],
+      "ascend_parameters": [
+        "int32_t data_dim,T*weights,T*ms,T*vs,T*g_prevs,const T*const beta1_power,const T*const beta2_power,const T*const lr_,const T*const beta1_,const T*const beta2_,const T*const delta_,const T*const epsilon_,const T*const weight_decay_,const T*grads,int nan_log_interval"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "source": "optimizer/tensorflow/assign_op/assign_op.cu",
+      "kernel": "ApplyAssignKernel",
+      "ascend_source": "optimizer/tensorflow/assign_op/assign_op.asc",
+      "ascend_kernel": "ApplyAssignKernel",
+      "original_parameters": [
+        "int32_t data_dim,T*weights,const T*grads,int nan_log_interval"
+      ],
+      "ascend_parameters": [
+        "int32_t data_dim,T*weights,const T*grads,int nan_log_interval"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "source": "optimizer/tensorflow/ftml_op/ftml_op.cu",
+      "kernel": "ApplyFTMLKernel",
+      "ascend_source": "optimizer/tensorflow/ftml_op/ftml_op.asc",
+      "ascend_kernel": "ApplyFTMLKernel",
+      "original_parameters": [
+        "int32_t data_dim,T*weights,T*vs,T*ds,T*zs,T*beta1_power,T*beta2_power,const T*const lr_,const T*const beta1_,const T*const beta2_,const T*const weight_decay_,const T*const epsilon_,const T*grads,int nan_log_interval"
+      ],
+      "ascend_parameters": [
+        "int32_t data_dim,T*weights,T*vs,T*ds,T*zs,T*beta1_power,T*beta2_power,const T*const lr_,const T*const beta1_,const T*const beta2_,const T*const weight_decay_,const T*const epsilon_,const T*grads,int nan_log_interval"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "source": "optimizer/tensorflow/ftrl_op/ftrl_op.cu",
+      "kernel": "ApplyFTRLKernel",
+      "ascend_source": "optimizer/tensorflow/ftrl_op/ftrl_op.asc",
+      "ascend_kernel": "ApplyFTRLKernel",
+      "original_parameters": [
+        "int32_t data_dim,T*weights,T*ns,T*zs,const T*const lr_,const T*const epsilon_,const T*const lambda1_,const T*const lambda2_,const T*const clip_state_value_,const T*const const_bias_,const T*grads,int nan_log_interval"
+      ],
+      "ascend_parameters": [
+        "int32_t data_dim,T*weights,T*ns,T*zs,const T*const lr_,const T*const epsilon_,const T*const lambda1_,const T*const lambda2_,const T*const clip_state_value_,const T*const const_bias_,const T*grads,int nan_log_interval"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "source": "optimizer/tensorflow/rmsprop_v2_lamb_op/rmsprop_v2_lamb_op.cu",
+      "kernel": "ApplyRMSPropV2LambKernel1",
+      "ascend_source": "optimizer/tensorflow/rmsprop_v2_lamb_op/rmsprop_v2_lamb_op.asc",
+      "ascend_kernel": "ApplyRMSPropV2LambKernel1",
+      "original_parameters": [
+        "int32_t data_dim,T*weights,T*vs,T*updates,T*w_norm_outputs,T*u_norm_outputs,const T*lr_,const T*beta2_,const T*epsilon_,const T*weight_decay_,const bool*ignore_zero_grad_,const T*grads,int nan_log_interval"
+      ],
+      "ascend_parameters": [
+        "int32_t data_dim,T*weights,T*vs,T*updates,T*w_norm_outputs,T*u_norm_outputs,const T*lr_,const T*beta2_,const T*epsilon_,const T*weight_decay_,const bool*ignore_zero_grad_,const T*grads,int nan_log_interval"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "source": "optimizer/tensorflow/rmsprop_v2_lamb_op/rmsprop_v2_lamb_op.cu",
+      "kernel": "ApplyRMSPropV2LambKernel2",
+      "ascend_source": "optimizer/tensorflow/rmsprop_v2_lamb_op/rmsprop_v2_lamb_op.asc",
+      "ascend_kernel": "ApplyRMSPropV2LambKernel2",
+      "original_parameters": [
+        "int32_t count,T*ratio_output,T*w_norm_outputs,T*u_norm_outputs,const T*lr_,const T*lamb_max_ratio_,const T*lamb_eps_"
+      ],
+      "ascend_parameters": [
+        "int32_t count,T*ratio_output,T*w_norm_outputs,T*u_norm_outputs,const T*lr_,const T*lamb_max_ratio_,const T*lamb_eps_"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "source": "optimizer/tensorflow/rmsprop_v2_lamb_op/rmsprop_v2_lamb_op.cu",
+      "kernel": "ApplyRMSPropV2LambKernel3",
+      "ascend_source": "optimizer/tensorflow/rmsprop_v2_lamb_op/rmsprop_v2_lamb_op.asc",
+      "ascend_kernel": "ApplyRMSPropV2LambKernel3",
+      "original_parameters": [
+        "int32_t data_dim,T*ratio,T*weights,T*updates,int nan_log_interval"
+      ],
+      "ascend_parameters": [
+        "int32_t data_dim,T*ratio,T*weights,T*updates,int nan_log_interval"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "source": "optimizer/tensorflow/rmsprop_v2_op/rmsprop_v2_op.cu",
+      "kernel": "ApplyRMSPropV2Kernel",
+      "ascend_source": "optimizer/tensorflow/rmsprop_v2_op/rmsprop_v2_op.asc",
+      "ascend_kernel": "ApplyRMSPropV2Kernel",
+      "original_parameters": [
+        "int32_t data_dim,T*weights,T*vs,const T*const lr_,const T*const beta2_,const T*const epsilon_,const T*const weight_decay_,const bool*const ignore_zero_grad_,const T*grads,int nan_log_interval"
+      ],
+      "ascend_parameters": [
+        "int32_t data_dim,T*weights,T*vs,const T*const lr_,const T*const beta2_,const T*const epsilon_,const T*const weight_decay_,const bool*const ignore_zero_grad_,const T*grads,int nan_log_interval"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "source": "trainer/embedding/core/storage/gpu/chunk_store_gpu/chunk_store_gpu.cu",
+      "kernel": "k_read_embedding",
+      "ascend_source": "trainer/embedding/core/storage/npu/chunk_store_npu/chunk_store_npu.asc",
+      "ascend_kernel": "k_read_embedding",
+      "original_parameters": [
+        "OptimizerT*opt,EmbeddingSliceMeta emb_slice_meta,ChunkStoreGPUMeta chunk_meta,size_t ufid_num,const OffsetT*hvi,const int64_t*row_offsets,const int64_t*positions,ComputeT*embedding,bool skip_all"
+      ],
+      "ascend_parameters": [
+        "OptimizerT*opt,EmbeddingSliceMeta emb_slice_meta,ChunkStoreNPUMeta chunk_meta,size_t ufid_num,const OffsetT*hvi,const int64_t*row_offsets,const int64_t*positions,ComputeT*embedding,bool skip_all"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "source": "trainer/embedding/core/storage/gpu/chunk_store_gpu/chunk_store_gpu.cu",
+      "kernel": "k_update_embedding",
+      "ascend_source": "trainer/embedding/core/storage/npu/chunk_store_npu/chunk_store_npu.asc",
+      "ascend_kernel": "k_update_embedding",
+      "original_parameters": [
+        "OptimizerT*opt,EmbeddingSliceMeta emb_slice_meta,ChunkStoreGPUMeta chunk_meta,size_t ufid_num,const OffsetT*hvi,const int64_t*row_offsets,const int64_t*positions,const FIDTsT*fid_ts,const FIDStatT*fid_stats,const CountT*fid_count,const ComputeT*grads,optimizer::UpdateKernelParams params,const float*has_nan_inf_in_grad,uint32_t*update_nan_flag"
+      ],
+      "ascend_parameters": [
+        "OptimizerT*opt,EmbeddingSliceMeta emb_slice_meta,ChunkStoreNPUMeta chunk_meta,size_t ufid_num,const OffsetT*hvi,const int64_t*row_offsets,const int64_t*positions,const FIDTsT*fid_ts,const FIDStatT*fid_stats,const CountT*fid_count,const ComputeT*grads,optimizer::UpdateKernelParams params,const float*has_nan_inf_in_grad,uint32_t*update_nan_flag"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "source": "trainer/embedding/core/storage/gpu/chunk_store_gpu/chunk_store_gpu.cu",
+      "kernel": "k_init_embedding",
+      "ascend_source": "trainer/embedding/core/storage/npu/chunk_store_npu/chunk_store_npu.asc",
+      "ascend_kernel": "k_init_embedding",
+      "original_parameters": [
+        "OptimizerT*opt,const OffsetT*empty_indices,size_t empty_num,const int32_t*filter_masks,int chunk_row_bytes,EmbeddingSliceMeta emb_slice_meta,ComputeT*embedding,curandState*state"
+      ],
+      "ascend_parameters": [
+        "OptimizerT*opt,const OffsetT*empty_indices,size_t empty_num,const int32_t*filter_masks,int chunk_row_bytes,EmbeddingSliceMeta emb_slice_meta,ComputeT*embedding,curandState*state"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "source": "trainer/embedding/core/storage/gpu/embedding_amp_gpu/embedding_amp_gpu.cuh",
+      "kernel": "k_gather",
+      "ascend_source": "trainer/embedding/core/storage/npu/embedding_amp_npu/embedding_amp_npu_device.h",
+      "ascend_kernel": "k_gather",
+      "original_parameters": [
+        "ChunkStoreGPUMeta chunk_meta,size_t hvi_num,const OffsetT*hvi,int8_t*embedding"
+      ],
+      "ascend_parameters": [
+        "ChunkStoreNPUMeta chunk_meta,size_t hvi_num,const OffsetT*hvi,int8_t*embedding"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "source": "trainer/embedding/core/storage/gpu/embedding_amp_gpu/embedding_amp_gpu.cuh",
+      "kernel": "k_scatter_update",
+      "ascend_source": "trainer/embedding/core/storage/npu/embedding_amp_npu/embedding_amp_npu_device.h",
+      "ascend_kernel": "k_scatter_update",
+      "original_parameters": [
+        "ChunkStoreGPUMeta chunk_meta,size_t hvi_num,const OffsetT*hvi,const int8_t*embedding"
+      ],
+      "ascend_parameters": [
+        "ChunkStoreNPUMeta chunk_meta,size_t hvi_num,const OffsetT*hvi,const int8_t*embedding"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "source": "trainer/embedding/core/storage/gpu/embedding_amp_gpu/embedding_amp_gpu.cuh",
+      "kernel": "k_scatter_update_tf32",
+      "ascend_source": "trainer/embedding/core/storage/npu/embedding_amp_npu/embedding_amp_npu_device.h",
+      "ascend_kernel": "k_scatter_update_tf32",
+      "original_parameters": [
+        "ChunkStoreGPUMeta chunk_meta,size_t float_num,size_t extra_num,size_t smem_num,size_t hvi_num,const OffsetT*hvi,float*embedding"
+      ],
+      "ascend_parameters": [
+        "ChunkStoreNPUMeta chunk_meta,size_t float_num,size_t extra_num,size_t smem_num,size_t hvi_num,const OffsetT*hvi,float*embedding"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "source": "trainer/embedding/core/storage/gpu/embedding_amp_gpu/embedding_amp_gpu.cuh",
+      "kernel": "k_gather_tf32",
+      "ascend_source": "trainer/embedding/core/storage/npu/embedding_amp_npu/embedding_amp_npu_device.h",
+      "ascend_kernel": "k_gather_tf32",
+      "original_parameters": [
+        "ChunkStoreGPUMeta chunk_meta,size_t float_num,size_t extra_num,size_t smem_num,size_t hvi_num,const OffsetT*hvi,float*embedding,unsigned long long base_seed"
+      ],
+      "ascend_parameters": [
+        "ChunkStoreNPUMeta chunk_meta,size_t float_num,size_t extra_num,size_t smem_num,size_t hvi_num,const OffsetT*hvi,float*embedding,unsigned long long base_seed"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "source": "trainer/embedding/core/storage/gpu/embedding_amp_gpu/embedding_amp_gpu.cuh",
+      "kernel": "k_compress_init_value_tf32",
+      "ascend_source": "trainer/embedding/core/storage/npu/embedding_amp_npu/embedding_amp_npu_device.h",
+      "ascend_kernel": "k_compress_init_value_tf32",
+      "original_parameters": [
+        "float*embedding,const OffsetT*empty_indices,size_t float_num,size_t extra_num,size_t smem_num"
+      ],
+      "ascend_parameters": [
+        "float*embedding,const OffsetT*empty_indices,size_t float_num,size_t extra_num,size_t smem_num"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "source": "trainer/embedding/core/storage/gpu/embedding_kernel_utils/embedding_kernel_utils.cu",
+      "kernel": "k_curand_init",
+      "ascend_source": "trainer/embedding/core/storage/npu/embedding_kernel_utils/embedding_kernel_utils.asc",
+      "ascend_kernel": "k_curand_init",
+      "original_parameters": [
+        "int seed,curandState*state"
+      ],
+      "ascend_parameters": [
+        "int seed,curandState*state"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "source": "trainer/ops/comm/global_norm/clip_by_global_norm/clip_by_global_norm.cu",
+      "kernel": "element_wise_mul",
+      "ascend_source": "trainer/ops/comm/global_norm/clip_by_global_norm/clip_by_global_norm.asc",
+      "ascend_kernel": "element_wise_mul",
+      "original_parameters": [
+        "const float**input_ptrs,int32_t*len,float**output_ptrs,int size,float scale"
+      ],
+      "ascend_parameters": [
+        "const float**input_ptrs,int32_t*len,float**output_ptrs,int size,float scale"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "source": "trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_backward/gpu_pooling_backward.cuh",
+      "kernel": "generate_assign_edges_kernel",
+      "ascend_source": "trainer/ops/comm/npu_pooling_kernel/npu_pooling_backward/npu_pooling_backward.h",
+      "ascend_kernel": "generate_assign_edges_kernel",
+      "original_parameters": [
+        "int*edge_in_for_assign,int*edge_out_for_assign,const int*edge_in,const int*edge_out,const int ufid_cnts,int*counter,const int edge_in_length"
+      ],
+      "ascend_parameters": [
+        "int*edge_in_for_assign,int*edge_out_for_assign,const int*edge_in,const int*edge_out,const int ufid_cnts,int*counter,const int edge_in_length"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "source": "trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_backward/gpu_pooling_backward.cuh",
+      "kernel": "gpu_pooling_backward_kernel",
+      "ascend_source": "trainer/ops/comm/npu_pooling_kernel/npu_pooling_backward/npu_pooling_backward.h",
+      "ascend_kernel": "npu_pooling_backward_kernel",
+      "original_parameters": [
+        "const DATA_TYPE*__restrict__ grad_table,const int*__restrict__ edge_in,const int*__restrict__ edge_out,DATA_TYPE*__restrict__ pooling_table,const int64_t emb_dim,const int edge_length"
+      ],
+      "ascend_parameters": [
+        "const DATA_TYPE*__restrict__ grad_table,const int*__restrict__ edge_in,const int*__restrict__ edge_out,DATA_TYPE*__restrict__ pooling_table,const int64_t emb_dim,const int edge_length"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "source": "trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_forward/gpu_pooling_forward.cuh",
+      "kernel": "init_kernel",
+      "ascend_source": "trainer/ops/comm/npu_pooling_kernel/npu_pooling_forward/npu_pooling_forward.h",
+      "ascend_kernel": "init_kernel",
+      "original_parameters": [
+        "const T num,T*array,const int64_t size"
+      ],
+      "ascend_parameters": [
+        "const T num,T*array,const int64_t size"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "source": "trainer/ops/comm/gpu_pooling_kernel/gpu_pooling_forward/gpu_pooling_forward.cuh",
+      "kernel": "gpu_pooling_forward_kernel",
+      "ascend_source": "trainer/ops/comm/npu_pooling_kernel/npu_pooling_forward/npu_pooling_forward.h",
+      "ascend_kernel": "npu_pooling_forward_kernel",
+      "original_parameters": [
+        "const DATA_TYPE*__restrict__ emb_table,const int*__restrict__ edge_in,const int*__restrict__ edge_out,DATA_TYPE*__restrict__ pooling_table,const int64_t emb_dim,const int edge_length"
+      ],
+      "ascend_parameters": [
+        "const DATA_TYPE*__restrict__ emb_table,const int*__restrict__ edge_in,const int*__restrict__ edge_out,DATA_TYPE*__restrict__ pooling_table,const int64_t emb_dim,const int edge_length"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "source": "trainer/ops/comm/gpu_transpose/gpu_transpose/gpu_transpose.cu",
+      "kernel": "gpu_transpose",
+      "ascend_source": "trainer/ops/comm/npu_transpose/npu_transpose/npu_transpose.asc",
+      "ascend_kernel": "npu_transpose",
+      "original_parameters": [
+        "const DATA_TYPE*A,const int32_t*src,const int32_t*dst,int32_t n,int32_t k,DATA_TYPE*B"
+      ],
+      "ascend_parameters": [
+        "const DATA_TYPE*A,const int32_t*src,const int32_t*dst,int32_t n,int32_t k,DATA_TYPE*B"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "source": "trainer/ops/comm/gpu_transpose/gpu_transpose/gpu_transpose.cu",
+      "kernel": "gpu_transpose_v2",
+      "ascend_source": "trainer/ops/comm/npu_transpose/npu_transpose/npu_transpose.asc",
+      "ascend_kernel": "npu_transpose_v2",
+      "original_parameters": [
+        "const DATA_TYPE*__restrict__ A,const size_t*__restrict__ src_block_offset,const size_t*__restrict__ dst_block_offset,const size_t*__restrict__ block_copy_size,DATA_TYPE*__restrict__ B"
+      ],
+      "ascend_parameters": [
+        "const DATA_TYPE*__restrict__ A,const size_t*__restrict__ src_block_offset,const size_t*__restrict__ dst_block_offset,const size_t*__restrict__ block_copy_size,DATA_TYPE*__restrict__ B"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "source": "trainer/ops/comm/math/segment_sum/segment_sum.cu",
+      "kernel": "UnsortedSegmentRegCachedKernel",
+      "ascend_source": "trainer/ops/comm/math/segment_sum/segment_sum.asc",
+      "ascend_kernel": "UnsortedSegmentRegCachedKernel",
+      "original_parameters": [
+        "const int64_t input_outer_dim_size,const int64_t inner_dim_size,const int64_t output_outer_dim_size,const Index*segment_ids,const T*input,T*output,const int64_t total_stripe_count"
+      ],
+      "ascend_parameters": [
+        "const int64_t input_outer_dim_size,const int64_t inner_dim_size,const int64_t output_outer_dim_size,const Index*segment_ids,const T*input,T*output,const int64_t total_stripe_count"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "source": "trainer/ops/comm/nccl/unpack_allgather_kernel/unpack_allgather_kernel.cu",
+      "kernel": "unpack_allgather_kernel",
+      "ascend_source": "trainer/ops/comm/nccl/unpack_allgather_kernel/unpack_allgather_kernel.asc",
+      "ascend_kernel": "unpack_allgather_kernel",
+      "original_parameters": [
+        "const float*global_packed,float**flat_vars_out,const int*d_var_sizes,const long long*d_input_rank_offsets,const int*d_input_var_offsets_in_rank,int num_vars,int world_size"
+      ],
+      "ascend_parameters": [
+        "const float*global_packed,float**flat_vars_out,const int*d_var_sizes,const long long*d_input_rank_offsets,const int*d_input_var_offsets_in_rank,int num_vars,int world_size"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "source": "trainer/ops/comm/nccl/unpack_allgather_kernel/unpack_allgather_kernel.cu",
+      "kernel": "unpack_allgather_with_segments_kernel",
+      "ascend_source": "trainer/ops/comm/nccl/unpack_allgather_kernel/unpack_allgather_kernel.asc",
+      "ascend_kernel": "unpack_allgather_with_segments_kernel",
+      "original_parameters": [
+        "const float*__restrict__ input_tensor,float**__restrict__ output_tensors,const SegmentDescriptor*__restrict__ segments,int num_segments"
+      ],
+      "ascend_parameters": [
+        "const float*__restrict__ input_tensor,float**__restrict__ output_tensors,const SegmentDescriptor*__restrict__ segments,int num_segments"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "source": "trainer/ops/comm/nccl/unpack_allgather_kernel/unpack_allgather_kernel.cu",
+      "kernel": "unpack_allgather_add_with_segments_kernel",
+      "ascend_source": "trainer/ops/comm/nccl/unpack_allgather_kernel/unpack_allgather_kernel.asc",
+      "ascend_kernel": "unpack_allgather_add_with_segments_kernel",
+      "original_parameters": [
+        "const float*__restrict__ input_tensor,float**__restrict__ output_tensors,const SegmentDescriptor*__restrict__ segments,int num_segments"
+      ],
+      "ascend_parameters": [
+        "const float*__restrict__ input_tensor,float**__restrict__ output_tensors,const SegmentDescriptor*__restrict__ segments,int num_segments"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "source": "trainer/ops/comm/size_tensor/size_tensor/size_tensor.cu",
+      "kernel": "size_tensor_kernel",
+      "ascend_source": "trainer/ops/comm/size_tensor/size_tensor/size_tensor.asc",
+      "ascend_kernel": "size_tensor_kernel",
+      "original_parameters": [
+        "const int32_t*edge_out,int32_t*output,int32_t n"
+      ],
+      "ascend_parameters": [
+        "const int32_t*edge_out,int32_t*output,int32_t n"
+      ],
+      "status": "MATCH"
+    }
+  ],
+  "scope": "Original __global__ typed argument lists after documented NPU renames; does not assert external framework ABI or numerical equality."
+}

@@ -1,0 +1,170 @@
+[
+  {
+    "kind": 0,
+    "name": "adacount",
+    "config_type": "AdaCountConfig",
+    "impl_type": "AdaCountCUDAImpl",
+    "state_count": 1,
+    "shared_state0": true,
+    "shared_state2": false,
+    "exports": [
+      "helios_sparse_adacount_init_f32",
+      "helios_sparse_adacount_get_f32",
+      "helios_sparse_adacount_update_f32"
+    ]
+  },
+  {
+    "kind": 1,
+    "name": "adacount_group_lasso",
+    "config_type": "AdaCountGroupLassoConfig",
+    "impl_type": "AdaCountGroupLassoCUDAImpl",
+    "state_count": 2,
+    "shared_state0": true,
+    "shared_state2": false,
+    "exports": [
+      "helios_sparse_adacount_group_lasso_init_f32",
+      "helios_sparse_adacount_group_lasso_get_f32",
+      "helios_sparse_adacount_group_lasso_update_f32"
+    ]
+  },
+  {
+    "kind": 2,
+    "name": "adagrad",
+    "config_type": "AdaGradConfig",
+    "impl_type": "AdaGradCUDAImpl",
+    "state_count": 1,
+    "shared_state0": false,
+    "shared_state2": false,
+    "exports": [
+      "helios_sparse_adagrad_init_f32",
+      "helios_sparse_adagrad_get_f32",
+      "helios_sparse_adagrad_update_f32"
+    ]
+  },
+  {
+    "kind": 3,
+    "name": "adamw",
+    "config_type": "AdamWConfig",
+    "impl_type": "AdamWCUDAImpl",
+    "state_count": 3,
+    "shared_state0": false,
+    "shared_state2": true,
+    "exports": [
+      "helios_sparse_adamw_init_f32",
+      "helios_sparse_adamw_get_f32",
+      "helios_sparse_adamw_update_f32"
+    ]
+  },
+  {
+    "kind": 4,
+    "name": "adanorm",
+    "config_type": "AdaNormConfig",
+    "impl_type": "AdaNormCUDAImpl",
+    "state_count": 1,
+    "shared_state0": true,
+    "shared_state2": false,
+    "exports": [
+      "helios_sparse_adanorm_init_f32",
+      "helios_sparse_adanorm_get_f32",
+      "helios_sparse_adanorm_update_f32"
+    ]
+  },
+  {
+    "kind": 5,
+    "name": "assign",
+    "config_type": "AssignConfig",
+    "impl_type": "AssignCUDAImpl",
+    "state_count": 0,
+    "shared_state0": false,
+    "shared_state2": false,
+    "exports": [
+      "helios_sparse_assign_init_f32",
+      "helios_sparse_assign_get_f32",
+      "helios_sparse_assign_update_f32"
+    ]
+  },
+  {
+    "kind": 6,
+    "name": "ftrl",
+    "config_type": "FTRLConfig",
+    "impl_type": "FtrlCUDAImpl",
+    "state_count": 2,
+    "shared_state0": false,
+    "shared_state2": false,
+    "exports": [
+      "helios_sparse_ftrl_init_f32",
+      "helios_sparse_ftrl_get_f32",
+      "helios_sparse_ftrl_update_f32"
+    ]
+  },
+  {
+    "kind": 7,
+    "name": "ftrl_group_lasso",
+    "config_type": "FTRLGroupLassoConfig",
+    "impl_type": "FtrlGroupLassoCUDAImpl",
+    "state_count": 2,
+    "shared_state0": false,
+    "shared_state2": false,
+    "exports": [
+      "helios_sparse_ftrl_group_lasso_init_f32",
+      "helios_sparse_ftrl_group_lasso_get_f32",
+      "helios_sparse_ftrl_group_lasso_update_f32"
+    ]
+  },
+  {
+    "kind": 8,
+    "name": "ftrl_vec",
+    "config_type": "FTRLVecConfig",
+    "impl_type": "FTRLVecCUDAImpl",
+    "state_count": 2,
+    "shared_state0": false,
+    "shared_state2": false,
+    "exports": [
+      "helios_sparse_ftrl_vec_init_f32",
+      "helios_sparse_ftrl_vec_get_f32",
+      "helios_sparse_ftrl_vec_update_f32"
+    ]
+  },
+  {
+    "kind": 9,
+    "name": "moving_average",
+    "config_type": "MovingAverageConfig",
+    "impl_type": "MovingAverageCUDAImpl",
+    "state_count": 0,
+    "shared_state0": false,
+    "shared_state2": false,
+    "exports": [
+      "helios_sparse_moving_average_init_f32",
+      "helios_sparse_moving_average_get_f32",
+      "helios_sparse_moving_average_update_f32"
+    ]
+  },
+  {
+    "kind": 10,
+    "name": "rmsprop_v2",
+    "config_type": "RMSPropV2Config",
+    "impl_type": "RMSPropV2CUDAImpl",
+    "state_count": 1,
+    "shared_state0": false,
+    "shared_state2": false,
+    "exports": [
+      "helios_sparse_rmsprop_v2_init_f32",
+      "helios_sparse_rmsprop_v2_get_f32",
+      "helios_sparse_rmsprop_v2_update_f32"
+    ]
+  },
+  {
+    "kind": 11,
+    "name": "sgd",
+    "config_type": "SGDConfig",
+    "impl_type": "SGDCUDAImpl",
+    "state_count": 0,
+    "shared_state0": false,
+    "shared_state2": false,
+    "exports": [
+      "helios_sparse_sgd_init_f32",
+      "helios_sparse_sgd_get_f32",
+      "helios_sparse_sgd_update_f32"
+    ]
+  }
+]

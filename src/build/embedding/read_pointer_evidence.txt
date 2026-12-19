@@ -1,0 +1,26 @@
+CANN 9.3.0 / DAV_3510 / pure SIMT
+Original public typed kernel interfaces retained.
+
+Before
+Disassembly of section .text._ZN9embedding16k_read_embeddingIffN9optimizer15AscendOptimizerIN15byted_optimizer6common14AdaCountConfigEfNS1_16AdaCountCUDAImplELi1ENS1_25StandaloneOptimizerConfigIS5_EEEEEEvPT1_NS1_18EmbeddingSliceMetaENS_17ChunkStoreGPUMetaEmPKiPKlSH_PT0_b_simt_entry:
+     620:	ISETP.EQ.AND.s32 	P0, PT, R5, R25, P1 wait:0b0000000 stall:7
+     628:	BRANCH 	248, P0 wait:0b0000000 stall:5 <_ZN9embedding16k_read_embeddingIffN9optimizer15AscendOptimizerIN15byted_optimizer6common14AdaCountConfigEfNS1_16AdaCountCUDAImplELi1ENS1_25StandaloneOptimizerConfigIS5_EEEEEEvPT1_NS1_18EmbeddingSliceMetaENS_17ChunkStoreGPUMetaEmPKiPKlSH_PT0_b_simt_entry+0x720>
+     630:	LDK.NMFV.b32 	R8, [R2+2] ws:0 rs:7 wait:0b0000001 stall:2
+     638:	LDK.NMFV.b32 	R9, [R2+3] ws:1 rs:7 wait:0b0000000 stall:2
+     640:	LDG.C.NMFV.b64 	R4, [R8] ws:0 rs:7 wait:0b0000011 stall:3
+     648:	LD.C.NMFV.u8 	R4, [R4+50] ws:0 rs:7 wait:0b0000001 stall:2
+     650:	ISETP.EQ.AND.s32 	P0, PT, R4, #0, PT wait:0b0000001 stall:6
+     660:	BRANCH 	80, P0 wait:0b0000000 stall:5 <_ZN9embedding16k_read_embeddingIffN9optimizer15AscendOptimizerIN15byted_optimizer6common14AdaCountConfigEfNS1_16AdaCountCUDAImplELi1ENS1_25StandaloneOptimizerConfigIS5_EEEEEEvPT1_NS1_18EmbeddingSliceMetaENS_17ChunkStoreGPUMetaEmPKiPKlSH_PT0_b_simt_entry+0x6b0>
+     668:	LD.C.NMFV.b32 	R4, [S28+1] ws:0 rs:7 wait:0b0000001 stall:2
+
+After
+Disassembly of section .text._ZN9embedding16k_read_embeddingIffN9optimizer15AscendOptimizerIN15byted_optimizer6common14AdaCountConfigEfNS1_16AdaCountCUDAImplELi1ENS1_25StandaloneOptimizerConfigIS5_EEEEEEvPT1_NS1_18EmbeddingSliceMetaENS_17ChunkStoreGPUMetaEmPKiPKlSH_PT0_b_simt_entry:
+     638:	LDK.NMFV.b32 	R5, [R2+9] ws:1 rs:7 wait:0b0000000 stall:3
+     640:	LDG.C.NMFV.b64 	R4, [R4] ws:0 rs:7 wait:0b0000011 stall:2
+     648:	IADD.X 		P0, R4, R4, #50, !PT wait:0b0000001 stall:3
+     658:	IADD.X 		P0, R5, R5, #0, P0 wait:0b0000000 stall:7
+     668:	IMAD.WIDE.u32 	R4, RZ, RZ, R4 wait:0b0000000 stall:12
+     670:	LDG.NC.NMFV.s8 	R4, [R4] ws:0 rs:1 wait:0b0000000 stall:2
+     678:	MOVI 		R5, #255 wait:0b0000010 stall:2
+     680:	LOP3 		R4, R4, R5, RZ,  #0b11101010 wait:0b0000001 stall:2
+     690:	ISETP.EQ.AND.s32 	P0, PT, R4, #0, PT wait:0b0000000 stall:6

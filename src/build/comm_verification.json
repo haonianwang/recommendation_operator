@@ -1,0 +1,240 @@
+{
+  "timestamp": "2026-12-19T09:30:07.138150+00:00",
+  "reference": "independent NumPy mathematical oracle; CUDA execution not performed",
+  "device": "npu:0",
+  "passed": 57,
+  "failed": 0,
+  "cases": [
+    {
+      "name": "init_f32_0_guards",
+      "status": "passed"
+    },
+    {
+      "name": "init_f32_7_guards",
+      "status": "passed"
+    },
+    {
+      "name": "init_f32_1025_guards",
+      "status": "passed"
+    },
+    {
+      "name": "init_i32_0_guards",
+      "status": "passed"
+    },
+    {
+      "name": "init_i32_7_guards",
+      "status": "passed"
+    },
+    {
+      "name": "init_i32_1025_guards",
+      "status": "passed"
+    },
+    {
+      "name": "init_f64_0_guards",
+      "status": "passed"
+    },
+    {
+      "name": "init_f64_7_guards",
+      "status": "passed"
+    },
+    {
+      "name": "init_f64_1025_guards",
+      "status": "passed"
+    },
+    {
+      "name": "init_bf16_bits",
+      "status": "passed"
+    },
+    {
+      "name": "init_f16_bits",
+      "status": "passed"
+    },
+    {
+      "name": "pool_forward_f32_7",
+      "status": "passed"
+    },
+    {
+      "name": "pool_backward_f32_7",
+      "status": "passed"
+    },
+    {
+      "name": "pool_forward_f32_63",
+      "status": "passed"
+    },
+    {
+      "name": "pool_backward_f32_63",
+      "status": "passed"
+    },
+    {
+      "name": "pool_forward_f32_257",
+      "status": "passed"
+    },
+    {
+      "name": "pool_backward_f32_257",
+      "status": "passed"
+    },
+    {
+      "name": "pool_forward_f32_1025",
+      "status": "passed"
+    },
+    {
+      "name": "pool_backward_f32_1025",
+      "status": "passed"
+    },
+    {
+      "name": "transpose_f32",
+      "status": "passed"
+    },
+    {
+      "name": "pool_forward_f16_7",
+      "status": "passed"
+    },
+    {
+      "name": "pool_backward_f16_7",
+      "status": "passed"
+    },
+    {
+      "name": "pool_forward_f16_63",
+      "status": "passed"
+    },
+    {
+      "name": "pool_backward_f16_63",
+      "status": "passed"
+    },
+    {
+      "name": "pool_forward_f16_257",
+      "status": "passed"
+    },
+    {
+      "name": "pool_backward_f16_257",
+      "status": "passed"
+    },
+    {
+      "name": "pool_forward_f16_1025",
+      "status": "passed"
+    },
+    {
+      "name": "pool_backward_f16_1025",
+      "status": "passed"
+    },
+    {
+      "name": "transpose_f16",
+      "status": "passed"
+    },
+    {
+      "name": "pool_forward_bf16_7",
+      "status": "passed"
+    },
+    {
+      "name": "pool_backward_bf16_7",
+      "status": "passed"
+    },
+    {
+      "name": "pool_forward_bf16_63",
+      "status": "passed"
+    },
+    {
+      "name": "pool_backward_bf16_63",
+      "status": "passed"
+    },
+    {
+      "name": "pool_forward_bf16_257",
+      "status": "passed"
+    },
+    {
+      "name": "pool_backward_bf16_257",
+      "status": "passed"
+    },
+    {
+      "name": "pool_forward_bf16_1025",
+      "status": "passed"
+    },
+    {
+      "name": "pool_backward_bf16_1025",
+      "status": "passed"
+    },
+    {
+      "name": "transpose_bf16",
+      "status": "passed"
+    },
+    {
+      "name": "transpose_v2_f32",
+      "status": "passed"
+    },
+    {
+      "name": "transpose_v2_f16",
+      "status": "passed"
+    },
+    {
+      "name": "transpose_v2_bf16",
+      "status": "passed"
+    },
+    {
+      "name": "transpose_v2_i32",
+      "status": "passed"
+    },
+    {
+      "name": "transpose_v2_i64",
+      "status": "passed"
+    },
+    {
+      "name": "assign_edges_duplicates",
+      "status": "passed"
+    },
+    {
+      "name": "size_tensor_duplicates",
+      "status": "passed"
+    },
+    {
+      "name": "unpack_allgather_ranks",
+      "status": "passed"
+    },
+    {
+      "name": "unpack_segments",
+      "status": "passed"
+    },
+    {
+      "name": "unpack_segments_add",
+      "status": "passed"
+    },
+    {
+      "name": "element_wise_mul_pointer_lists",
+      "status": "passed"
+    },
+    {
+      "name": "helios_unsorted_segment_f32_i32_t8",
+      "status": "passed"
+    },
+    {
+      "name": "helios_unsorted_segment_f32_i32_t16",
+      "status": "passed"
+    },
+    {
+      "name": "helios_unsorted_segment_f32_i64_t8",
+      "status": "passed"
+    },
+    {
+      "name": "helios_unsorted_segment_f32_i64_t16",
+      "status": "passed"
+    },
+    {
+      "name": "helios_unsorted_segment_f64_i32_t8",
+      "status": "passed"
+    },
+    {
+      "name": "helios_unsorted_segment_f64_i32_t16",
+      "status": "passed"
+    },
+    {
+      "name": "helios_unsorted_segment_f64_i64_t8",
+      "status": "passed"
+    },
+    {
+      "name": "helios_unsorted_segment_f64_i64_t16",
+      "status": "passed"
+    }
+  ],
+  "status": "passed",
+  "library_sha256": "a17eb729518a990c7b9ffaa5bcc383458027e8790dc40c23df5082871ab63f31",
+  "library": "/data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/build/libhelios_comm.so"
+}

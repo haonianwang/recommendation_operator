@@ -1,0 +1,22 @@
+{
+  "reference": "original NVIDIA cuRAND host header; CUDA-device normal comparison not performed",
+  "generators": {
+    "xorwow": {
+      "cases": 8,
+      "integers_exact": true,
+      "uniform_bits_exact": true,
+      "integer_state_exact": true,
+      "normal_host_max_abs_error": 2.384185791015625e-07,
+      "normal_cuda_device": "UNDETERMINED"
+    },
+    "philox": {
+      "cases": 8,
+      "integers_exact": true,
+      "uniform_bits_exact": true,
+      "integer_state_exact": true,
+      "normal_host_max_abs_error": 1.1920928955078125e-07,
+      "normal_cuda_device": "UNDETERMINED"
+    }
+  },
+  "status": "passed"
+}

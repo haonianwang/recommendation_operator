@@ -1,0 +1,225 @@
+In file included from /data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/optimizer/module.asc:2:
+In file included from /data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/optimizer/tensorflow/adamom_op/adamom_op.asc:2:
+In file included from /data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/optimizer/common/tensorflow_launch.h:4:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/framework/register_types.h:21:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/framework/resource_handle.h:22:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/framework/resource_base.h:23:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/lib/core/refcount.h:19:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/platform/refcount.h:19:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/platform/mutex.h:22:
+/usr/local/lib/python3.11/dist-packages/tensorflow/include/tsl/platform/mutex.h:105:18: warning: 'mutex' is deprecated: Use absl::Mutex instead. [-Wdeprecated-declarations]
+  typedef ::tsl::mutex mutex_type;
+                 ^
+/usr/local/lib/python3.11/dist-packages/tensorflow/include/tsl/platform/mutex.h:43:19: note: 'mutex' has been explicitly marked deprecated here
+class TF_LOCKABLE ABSL_DEPRECATED("Use absl::Mutex instead.") mutex {
+                  ^
+/usr/local/lib/python3.11/dist-packages/tensorflow/include/absl/base/attributes.h:683:49: note: expanded from macro 'ABSL_DEPRECATED'
+#define ABSL_DEPRECATED(message) __attribute__((deprecated(message)))
+                                                ^
+In file included from /data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/optimizer/module.asc:2:
+In file included from /data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/optimizer/tensorflow/adamom_op/adamom_op.asc:2:
+In file included from /data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/optimizer/common/tensorflow_launch.h:4:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/framework/register_types.h:21:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/framework/resource_handle.h:22:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/framework/resource_base.h:23:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/lib/core/refcount.h:19:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/platform/refcount.h:19:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/platform/mutex.h:22:
+/usr/local/lib/python3.11/dist-packages/tensorflow/include/tsl/platform/mutex.h:107:23: warning: 'mutex_type' is deprecated: Use absl::Mutex instead. [-Wdeprecated-declarations]
+  explicit mutex_lock(mutex_type& mu) TF_EXCLUSIVE_LOCK_FUNCTION(mu)
+                      ^
+/usr/local/lib/python3.11/dist-packages/tensorflow/include/tsl/platform/mutex.h:43:19: note: 'mutex' has been explicitly marked deprecated here
+class TF_LOCKABLE ABSL_DEPRECATED("Use absl::Mutex instead.") mutex {
+                  ^
+/usr/local/lib/python3.11/dist-packages/tensorflow/include/absl/base/attributes.h:683:49: note: expanded from macro 'ABSL_DEPRECATED'
+#define ABSL_DEPRECATED(message) __attribute__((deprecated(message)))
+                                                ^
+In file included from /data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/optimizer/module.asc:2:
+In file included from /data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/optimizer/tensorflow/adamom_op/adamom_op.asc:2:
+In file included from /data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/optimizer/common/tensorflow_launch.h:4:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/framework/register_types.h:21:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/framework/resource_handle.h:22:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/framework/resource_base.h:23:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/lib/core/refcount.h:19:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/platform/refcount.h:19:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/platform/mutex.h:22:
+/usr/local/lib/python3.11/dist-packages/tensorflow/include/tsl/platform/mutex.h:112:14: warning: 'mutex_type' is deprecated: Use absl::Mutex instead. [-Wdeprecated-declarations]
+  mutex_lock(mutex_type& mu, std::try_to_lock_t) TF_EXCLUSIVE_LOCK_FUNCTION(mu)
+             ^
+/usr/local/lib/python3.11/dist-packages/tensorflow/include/tsl/platform/mutex.h:43:19: note: 'mutex' has been explicitly marked deprecated here
+class TF_LOCKABLE ABSL_DEPRECATED("Use absl::Mutex instead.") mutex {
+                  ^
+/usr/local/lib/python3.11/dist-packages/tensorflow/include/absl/base/attributes.h:683:49: note: expanded from macro 'ABSL_DEPRECATED'
+#define ABSL_DEPRECATED(message) __attribute__((deprecated(message)))
+                                                ^
+In file included from /data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/optimizer/module.asc:2:
+In file included from /data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/optimizer/tensorflow/adamom_op/adamom_op.asc:2:
+In file included from /data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/optimizer/common/tensorflow_launch.h:4:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/framework/register_types.h:21:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/framework/resource_handle.h:22:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/framework/resource_base.h:23:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/lib/core/refcount.h:19:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/platform/refcount.h:19:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/platform/mutex.h:22:
+/usr/local/lib/python3.11/dist-packages/tensorflow/include/tsl/platform/mutex.h:130:3: warning: 'mutex_type' is deprecated: Use absl::Mutex instead. [-Wdeprecated-declarations]
+  mutex_type* mutex() { return mu_; }
+  ^
+/usr/local/lib/python3.11/dist-packages/tensorflow/include/tsl/platform/mutex.h:43:19: note: 'mutex' has been explicitly marked deprecated here
+class TF_LOCKABLE ABSL_DEPRECATED("Use absl::Mutex instead.") mutex {
+                  ^
+/usr/local/lib/python3.11/dist-packages/tensorflow/include/absl/base/attributes.h:683:49: note: expanded from macro 'ABSL_DEPRECATED'
+#define ABSL_DEPRECATED(message) __attribute__((deprecated(message)))
+                                                ^
+In file included from /data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/optimizer/module.asc:2:
+In file included from /data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/optimizer/tensorflow/adamom_op/adamom_op.asc:2:
+In file included from /data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/optimizer/common/tensorflow_launch.h:4:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/framework/register_types.h:21:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/framework/resource_handle.h:22:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/framework/resource_base.h:23:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/lib/core/refcount.h:19:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/platform/refcount.h:19:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/platform/mutex.h:22:
+/usr/local/lib/python3.11/dist-packages/tensorflow/include/tsl/platform/mutex.h:135:3: warning: 'mutex_type' is deprecated: Use absl::Mutex instead. [-Wdeprecated-declarations]
+  mutex_type* mu_;
+  ^
+/usr/local/lib/python3.11/dist-packages/tensorflow/include/tsl/platform/mutex.h:43:19: note: 'mutex' has been explicitly marked deprecated here
+class TF_LOCKABLE ABSL_DEPRECATED("Use absl::Mutex instead.") mutex {
+                  ^
+/usr/local/lib/python3.11/dist-packages/tensorflow/include/absl/base/attributes.h:683:49: note: expanded from macro 'ABSL_DEPRECATED'
+#define ABSL_DEPRECATED(message) __attribute__((deprecated(message)))
+                                                ^
+In file included from /data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/optimizer/module.asc:2:
+In file included from /data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/optimizer/tensorflow/adamom_op/adamom_op.asc:2:
+In file included from /data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/optimizer/common/tensorflow_launch.h:4:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/framework/register_types.h:21:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/framework/resource_handle.h:22:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/framework/resource_base.h:23:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/lib/core/refcount.h:19:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/platform/refcount.h:19:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/platform/mutex.h:22:
+/usr/local/lib/python3.11/dist-packages/tensorflow/include/tsl/platform/mutex.h:145:18: warning: 'mutex' is deprecated: Use absl::Mutex instead. [-Wdeprecated-declarations]
+  typedef ::tsl::mutex mutex_type;
+                 ^
+/usr/local/lib/python3.11/dist-packages/tensorflow/include/tsl/platform/mutex.h:43:19: note: 'mutex' has been explicitly marked deprecated here
+class TF_LOCKABLE ABSL_DEPRECATED("Use absl::Mutex instead.") mutex {
+                  ^
+/usr/local/lib/python3.11/dist-packages/tensorflow/include/absl/base/attributes.h:683:49: note: expanded from macro 'ABSL_DEPRECATED'
+#define ABSL_DEPRECATED(message) __attribute__((deprecated(message)))
+                                                ^
+In file included from /data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/optimizer/module.asc:2:
+In file included from /data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/optimizer/tensorflow/adamom_op/adamom_op.asc:2:
+In file included from /data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/optimizer/common/tensorflow_launch.h:4:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/framework/register_types.h:21:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/framework/resource_handle.h:22:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/framework/resource_base.h:23:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/lib/core/refcount.h:19:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/platform/refcount.h:19:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/platform/mutex.h:22:
+/usr/local/lib/python3.11/dist-packages/tensorflow/include/tsl/platform/mutex.h:147:27: warning: 'mutex_type' is deprecated: Use absl::Mutex instead. [-Wdeprecated-declarations]
+  explicit tf_shared_lock(mutex_type& mu) TF_SHARED_LOCK_FUNCTION(mu)
+                          ^
+/usr/local/lib/python3.11/dist-packages/tensorflow/include/tsl/platform/mutex.h:43:19: note: 'mutex' has been explicitly marked deprecated here
+class TF_LOCKABLE ABSL_DEPRECATED("Use absl::Mutex instead.") mutex {
+                  ^
+/usr/local/lib/python3.11/dist-packages/tensorflow/include/absl/base/attributes.h:683:49: note: expanded from macro 'ABSL_DEPRECATED'
+#define ABSL_DEPRECATED(message) __attribute__((deprecated(message)))
+                                                ^
+In file included from /data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/optimizer/module.asc:2:
+In file included from /data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/optimizer/tensorflow/adamom_op/adamom_op.asc:2:
+In file included from /data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/optimizer/common/tensorflow_launch.h:4:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/framework/register_types.h:21:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/framework/resource_handle.h:22:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/framework/resource_base.h:23:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/lib/core/refcount.h:19:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/platform/refcount.h:19:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/platform/mutex.h:22:
+/usr/local/lib/python3.11/dist-packages/tensorflow/include/tsl/platform/mutex.h:152:18: warning: 'mutex_type' is deprecated: Use absl::Mutex instead. [-Wdeprecated-declarations]
+  tf_shared_lock(mutex_type& mu, std::try_to_lock_t) TF_SHARED_LOCK_FUNCTION(mu)
+                 ^
+/usr/local/lib/python3.11/dist-packages/tensorflow/include/tsl/platform/mutex.h:43:19: note: 'mutex' has been explicitly marked deprecated here
+class TF_LOCKABLE ABSL_DEPRECATED("Use absl::Mutex instead.") mutex {
+                  ^
+/usr/local/lib/python3.11/dist-packages/tensorflow/include/absl/base/attributes.h:683:49: note: expanded from macro 'ABSL_DEPRECATED'
+#define ABSL_DEPRECATED(message) __attribute__((deprecated(message)))
+                                                ^
+In file included from /data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/optimizer/module.asc:2:
+In file included from /data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/optimizer/tensorflow/adamom_op/adamom_op.asc:2:
+In file included from /data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/optimizer/common/tensorflow_launch.h:4:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/framework/register_types.h:21:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/framework/resource_handle.h:22:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/framework/resource_base.h:23:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/lib/core/refcount.h:19:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/platform/refcount.h:19:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/platform/mutex.h:22:
+/usr/local/lib/python3.11/dist-packages/tensorflow/include/tsl/platform/mutex.h:170:3: warning: 'mutex_type' is deprecated: Use absl::Mutex instead. [-Wdeprecated-declarations]
+  mutex_type* mutex() { return mu_; }
+  ^
+/usr/local/lib/python3.11/dist-packages/tensorflow/include/tsl/platform/mutex.h:43:19: note: 'mutex' has been explicitly marked deprecated here
+class TF_LOCKABLE ABSL_DEPRECATED("Use absl::Mutex instead.") mutex {
+                  ^
+/usr/local/lib/python3.11/dist-packages/tensorflow/include/absl/base/attributes.h:683:49: note: expanded from macro 'ABSL_DEPRECATED'
+#define ABSL_DEPRECATED(message) __attribute__((deprecated(message)))
+                                                ^
+In file included from /data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/optimizer/module.asc:2:
+In file included from /data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/optimizer/tensorflow/adamom_op/adamom_op.asc:2:
+In file included from /data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/optimizer/common/tensorflow_launch.h:4:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/framework/register_types.h:21:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/framework/resource_handle.h:22:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/framework/resource_base.h:23:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/lib/core/refcount.h:19:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/platform/refcount.h:19:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/platform/mutex.h:22:
+/usr/local/lib/python3.11/dist-packages/tensorflow/include/tsl/platform/mutex.h:175:3: warning: 'mutex_type' is deprecated: Use absl::Mutex instead. [-Wdeprecated-declarations]
+  mutex_type* mu_;
+  ^
+/usr/local/lib/python3.11/dist-packages/tensorflow/include/tsl/platform/mutex.h:43:19: note: 'mutex' has been explicitly marked deprecated here
+class TF_LOCKABLE ABSL_DEPRECATED("Use absl::Mutex instead.") mutex {
+                  ^
+/usr/local/lib/python3.11/dist-packages/tensorflow/include/absl/base/attributes.h:683:49: note: expanded from macro 'ABSL_DEPRECATED'
+#define ABSL_DEPRECATED(message) __attribute__((deprecated(message)))
+                                                ^
+In file included from /data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/optimizer/module.asc:2:
+In file included from /data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/optimizer/tensorflow/adamom_op/adamom_op.asc:2:
+In file included from /data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/optimizer/common/tensorflow_launch.h:4:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/framework/register_types.h:21:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/framework/resource_handle.h:22:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/framework/resource_base.h:23:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/lib/core/refcount.h:19:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/platform/refcount.h:19:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/platform/mutex.h:22:
+/usr/local/lib/python3.11/dist-packages/tensorflow/include/tsl/platform/mutex.h:215:44: warning: 'condition_variable' is deprecated: Use absl::CondVar instead. [-Wdeprecated-declarations]
+                                           condition_variable* cv, int64_t ms) {
+                                           ^
+/usr/local/lib/python3.11/dist-packages/tensorflow/include/tsl/platform/mutex.h:183:7: note: 'condition_variable' has been explicitly marked deprecated here
+class ABSL_DEPRECATED("Use absl::CondVar instead.") condition_variable {
+      ^
+/usr/local/lib/python3.11/dist-packages/tensorflow/include/absl/base/attributes.h:683:49: note: expanded from macro 'ABSL_DEPRECATED'
+#define ABSL_DEPRECATED(message) __attribute__((deprecated(message)))
+                                                ^
+In file included from /data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/optimizer/module.asc:2:
+In file included from /data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/optimizer/tensorflow/adamom_op/adamom_op.asc:2:
+In file included from /data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/optimizer/common/tensorflow_launch.h:4:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/framework/register_types.h:21:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/framework/resource_handle.h:22:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/framework/resource_base.h:23:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/lib/core/refcount.h:19:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/platform/refcount.h:20:
+/usr/local/lib/python3.11/dist-packages/tensorflow/include/tsl/platform/refcount.h:158:13: warning: 'mutex' is deprecated: Use absl::Mutex instead. [-Wdeprecated-declarations]
+    mutable mutex mu;
+            ^
+/usr/local/lib/python3.11/dist-packages/tensorflow/include/tsl/platform/mutex.h:43:19: note: 'mutex' has been explicitly marked deprecated here
+class TF_LOCKABLE ABSL_DEPRECATED("Use absl::Mutex instead.") mutex {
+                  ^
+/usr/local/lib/python3.11/dist-packages/tensorflow/include/absl/base/attributes.h:683:49: note: expanded from macro 'ABSL_DEPRECATED'
+#define ABSL_DEPRECATED(message) __attribute__((deprecated(message)))
+                                                ^
+In file included from /data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/optimizer/module.asc:2:
+In file included from /data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/optimizer/tensorflow/adamom_op/adamom_op.asc:2:
+In file included from /data02/whn/train/helios-master-14be7a3932ca91320b5c88f3f61b997cacd69005/src/optimizer/common/tensorflow_launch.h:4:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/framework/register_types.h:21:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/framework/resource_handle.h:23:
+In file included from /usr/local/lib/python3.11/dist-packages/tensorflow/include/tensorflow/core/framework/tensor_shape.h:21:
+/usr/local/lib/python3.11/dist-packages/tensorflow/include/unsupported/Eigen/CXX11/Tensor:56:10: fatal error: 'cuda_runtime.h' file not found
+#include <cuda_runtime.h>
+         ^~~~~~~~~~~~~~~~
+12 warnings and 1 error generated when compiling for dav-c310-vec.

@@ -1,0 +1,18 @@
+In file included from src/trainer/embedding/module.asc:6:
+In file included from src/trainer/embedding/core/storage/gpu/embedding_amp_gpu/embedding_amp_gpu.asc:2:
+src/trainer/embedding/core/storage/gpu/embedding_amp_gpu/embedding_amp_gpu.cuh:16:1: warning: ignored 'inline' attribute on kernel function 'k_gather' [-Wcuda-compat]
+inline __global__ void k_gather(ChunkStoreGPUMeta chunk_meta, size_t hvi_num,
+^
+src/trainer/embedding/core/storage/gpu/embedding_amp_gpu/embedding_amp_gpu.cuh:33:1: warning: ignored 'inline' attribute on kernel function 'k_scatter_update' [-Wcuda-compat]
+inline __global__ void k_scatter_update(ChunkStoreGPUMeta chunk_meta,
+^
+src/trainer/embedding/core/storage/gpu/embedding_amp_gpu/embedding_amp_gpu.cuh:113:1: warning: ignored 'inline' attribute on kernel function 'k_scatter_update_tf32' [-Wcuda-compat]
+inline __global__ void k_scatter_update_tf32(ChunkStoreGPUMeta chunk_meta,
+^
+src/trainer/embedding/core/storage/gpu/embedding_amp_gpu/embedding_amp_gpu.cuh:239:1: warning: ignored 'inline' attribute on kernel function 'k_gather_tf32' [-Wcuda-compat]
+inline __global__ void k_gather_tf32(ChunkStoreGPUMeta chunk_meta,
+^
+src/trainer/embedding/core/storage/gpu/embedding_amp_gpu/embedding_amp_gpu.cuh:260:1: warning: ignored 'inline' attribute on kernel function 'k_compress_init_value_tf32' [-Wcuda-compat]
+inline __global__ void k_compress_init_value_tf32(float* embedding,
+^
+5 warnings generated when compiling for host.
